@@ -6,6 +6,7 @@
     <title>Risk framework | Vanstadt Capital</title>
     <meta name="description" content="Vanstadt Capital's risk framework: no leverage, position limits and exits tied to business data.">
     <meta name="theme-color" content="#000000">
+    <script>document.documentElement.classList.add('js');</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -25,7 +26,8 @@
     </header>
 
     <main>
-        <section class="page-head">
+        <section class="page-head has-photo">
+            <div class="duo page-photo"><img src="images/surf.jpg" alt="Waves breaking over deep water, seen from above"></div>
             <div class="wrap">
                 <h1 class="page-title">Volatility, yes. Ruin, never.</h1>
                 <p class="page-intro">A correct long-term thesis can sit alongside violent short-term losses. These rules exist so the fund can always stay invested through them, however wrong the timing turns out to be.</p>
@@ -36,39 +38,39 @@
             <div class="wrap">
                 <p class="kicker">Rules</p>
                 <ul class="rows">
-                    <li class="row">
+                    <li class="row reveal">
                         <h2 class="row-title">Capital</h2>
                         <p class="row-text">Proprietary capital only. Every position is fully paid for. No margin, no borrowed money and no leveraged ETFs.</p>
                     </li>
-                    <li class="row">
+                    <li class="row reveal">
                         <h2 class="row-title">No shorting</h2>
                         <p class="row-text">The fund is long-only. Views on companies at risk from AI are expressed by not owning them.</p>
                     </li>
-                    <li class="row">
+                    <li class="row reveal">
                         <h2 class="row-title">Position limits</h2>
                         <p class="row-text">No single position above 25% of the fund. Exposure to the AI build-out is capped at 60% of the fund.</p>
                     </li>
-                    <li class="row">
+                    <li class="row reveal">
                         <h2 class="row-title">Stress test</h2>
                         <p class="row-text">The portfolio is sized so that a correlated drop of 60% or more in AI stocks, like the one in July 2026, can be absorbed without forced selling.</p>
                     </li>
-                    <li class="row">
+                    <li class="row reveal">
                         <h2 class="row-title">Entry</h2>
                         <p class="row-text">New positions start at half size. The rest is added when operating data confirms the thesis, not when the price moves.</p>
                     </li>
-                    <li class="row">
+                    <li class="row reveal">
                         <h2 class="row-title">Trimming</h2>
                         <p class="row-text">Positions that grow beyond 1.5 times their target weight are trimmed back. Exposure is reduced when crowding or implied volatility rises sharply.</p>
                     </li>
-                    <li class="row">
+                    <li class="row reveal">
                         <h2 class="row-title">Exits</h2>
                         <p class="row-text">Every position has written exit criteria tied to business data. A position is also sold when its thesis is fully priced or its upside is capped, for example by fixed-price contracts.</p>
                     </li>
-                    <li class="row">
+                    <li class="row reveal">
                         <h2 class="row-title">Cash reserve</h2>
                         <p class="row-text">A cash reserve of 5% to 10% is held and used only to buy into drawdowns in companies that have already been researched.</p>
                     </li>
-                    <li class="row">
+                    <li class="row reveal">
                         <h2 class="row-title">Review</h2>
                         <p class="row-text">Positions and weights are reviewed monthly. Results are reported quarterly against the S&amp;P 500, with a semiconductor index as a second benchmark.</p>
                     </li>
@@ -106,5 +108,22 @@
             </div>
         </div>
     </footer>
+    <script>
+        // Reveals blocks as they scroll into view
+        const revealables = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('in');
+                        io.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.18 });
+            revealables.forEach((el) => io.observe(el));
+        } else {
+            revealables.forEach((el) => el.classList.add('in'));
+        }
+    </script>
 </body>
 </html>

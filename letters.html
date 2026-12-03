@@ -6,6 +6,7 @@
     <title>Letters | Vanstadt Capital</title>
     <meta name="description" content="Quarterly letters from Vanstadt Capital.">
     <meta name="theme-color" content="#000000">
+    <script>document.documentElement.classList.add('js');</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -25,7 +26,8 @@
     </header>
 
     <main>
-        <section class="page-head">
+        <section class="page-head has-photo">
+            <div class="duo page-photo"><img src="images/coast.jpg" alt="Aerial view of a coastline meeting open water"></div>
             <div class="wrap">
                 <h1 class="page-title">Quarterly letters.</h1>
                 <p class="page-intro">Each letter reports performance against the S&amp;P 500, the positions held and why, one in-depth thesis, and at least one thing the fund got wrong.</p>
@@ -74,5 +76,22 @@
             </div>
         </div>
     </footer>
+    <script>
+        // Reveals blocks as they scroll into view
+        const revealables = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('in');
+                        io.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.18 });
+            revealables.forEach((el) => io.observe(el));
+        } else {
+            revealables.forEach((el) => el.classList.add('in'));
+        }
+    </script>
 </body>
 </html>

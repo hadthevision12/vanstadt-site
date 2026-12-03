@@ -6,6 +6,7 @@
     <title>Approach | Vanstadt Capital</title>
     <meta name="description" content="How Vanstadt Capital invests: owning the constraints of the AI build-out.">
     <meta name="theme-color" content="#000000">
+    <script>document.documentElement.classList.add('js');</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -25,7 +26,8 @@
     </header>
 
     <main>
-        <section class="page-head">
+        <section class="page-head has-photo">
+            <div class="duo page-photo"><img src="images/peaks.jpg" alt="Snow-covered mountains above a frozen lake"></div>
             <div class="wrap">
                 <h1 class="page-title">Own the constraints.</h1>
                 <p class="page-intro">Vanstadt runs a concentrated, long-only portfolio built on one view: AI is improving faster than markets expect, and the companies that capture that progress in the near term are the ones that control what the build-out cannot do without.</p>
@@ -36,27 +38,27 @@
             <div class="wrap">
                 <p class="kicker">Principles</p>
                 <ul class="rows">
-                    <li class="row">
+                    <li class="row reveal">
                         <h2 class="row-title">Start upstream</h2>
                         <p class="row-text">Begin with the trajectory of AI capability and ask what it will run short of: memory bandwidth, compute capacity, power, interconnect and security. Scarcity shows up upstream before it shows up in downstream guidance.</p>
                     </li>
-                    <li class="row">
+                    <li class="row reveal">
                         <h2 class="row-title">Prefer cash to promises</h2>
                         <p class="row-text">Favor companies that can return a large share of their market value in cash over the next few years. Be skeptical of valuations that rely on decades of protection from intellectual property or headcount that AI is steadily commoditizing.</p>
                     </li>
-                    <li class="row">
+                    <li class="row reveal">
                         <h2 class="row-title">Buy asymmetry, not narrative</h2>
                         <p class="row-text">Buy when the price already assumes a downturn and the downside is limited by cash generation. Avoid paying for outcomes the market already expects.</p>
                     </li>
-                    <li class="row">
+                    <li class="row reveal">
                         <h2 class="row-title">Rotate as each stage is priced</h2>
                         <p class="row-text">Markets price each stage of a technology cycle separately. Move on as each constraint is recognized, rather than holding yesterday's winner after its upside is priced in or capped by fixed-price contracts.</p>
                     </li>
-                    <li class="row">
+                    <li class="row reveal">
                         <h2 class="row-title">Write down the variant view</h2>
                         <p class="row-text">Every position records where it differs from consensus and what evidence would prove it wrong. Disagreeing with respected investors is fine when the numbers support it.</p>
                     </li>
-                    <li class="row">
+                    <li class="row reveal">
                         <h2 class="row-title">Watch the business, not the quote</h2>
                         <p class="row-text">Positions are tracked through the operating data that drives them, such as contract pricing, capacity and revenue run-rates, and are exited when that data breaks the thesis.</p>
                     </li>
@@ -104,5 +106,22 @@
             </div>
         </div>
     </footer>
+    <script>
+        // Reveals blocks as they scroll into view
+        const revealables = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('in');
+                        io.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.18 });
+            revealables.forEach((el) => io.observe(el));
+        } else {
+            revealables.forEach((el) => el.classList.add('in'));
+        }
+    </script>
 </body>
 </html>

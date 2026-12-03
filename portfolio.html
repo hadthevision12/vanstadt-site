@@ -6,6 +6,7 @@
     <title>Portfolio | Vanstadt Capital</title>
     <meta name="description" content="Every position held by Vanstadt Capital, grouped by theme.">
     <meta name="theme-color" content="#000000">
+    <script>document.documentElement.classList.add('js');</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -68,63 +69,123 @@
                 <button class="filter" type="button" data-filter="diversifiers" aria-pressed="false">Diversifiers <span>3</span></button>
                 </div>
 
+                <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="m-labs" viewBox="0 0 200 140">
+    <g fill="none" stroke="currentColor" stroke-width="1.5">
+      <circle cx="150" cy="70" r="22"/><circle cx="150" cy="70" r="44"/><circle cx="150" cy="70" r="66"/>
+      <path d="M150 4 V136 M84 70 H216 M103 23 L197 117 M197 23 L103 117"/>
+    </g>
+    <g fill="currentColor"><circle cx="150" cy="26" r="4"/><circle cx="106" cy="70" r="4"/><circle cx="181" cy="101" r="4"/><circle cx="150" cy="70" r="6"/></g>
+  </symbol>
+  <symbol id="m-semis" viewBox="0 0 200 140">
+    <g fill="none" stroke="currentColor" stroke-width="1.5">
+      <rect x="104" y="24" width="92" height="92" rx="8"/><rect x="126" y="46" width="48" height="48" rx="4"/>
+      <path d="M118 24 V8 M134 24 V8 M150 24 V8 M166 24 V8 M182 24 V8 M118 116 V132 M134 116 V132 M150 116 V132 M166 116 V132 M182 116 V132 M104 38 H88 M104 54 H88 M104 70 H88 M104 86 H88 M104 102 H88"/>
+      <path d="M126 62 H174 M126 78 H174 M142 46 V94 M158 46 V94"/>
+    </g>
+  </symbol>
+  <symbol id="m-security" viewBox="0 0 200 140">
+    <g fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M150 12 L196 28 V68 C196 98 176 118 150 130 C124 118 104 98 104 68 V28 Z"/>
+      <path d="M150 34 L176 44 V68 C176 86 165 98 150 106 C135 98 124 86 124 68 V44 Z"/>
+      <rect x="138" y="64" width="24" height="20" rx="3"/><path d="M143 64 V58 a7 7 0 0 1 14 0 V64"/>
+    </g>
+  </symbol>
+  <symbol id="m-diversifiers" viewBox="0 0 200 140">
+    <g fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M96 120 H200"/>
+      <rect x="108" y="78" width="20" height="42" rx="3"/><rect x="140" y="52" width="20" height="68" rx="3"/><rect x="172" y="30" width="20" height="90" rx="3"/>
+      <path d="M100 96 C130 92 150 60 196 18"/>
+    </g>
+  </symbol>
+</svg>
                 <ul class="cards">
-                <li class="card" data-theme="labs">
-                    <span class="card-ticker">ANT</span>
+                <li class="card reveal" data-theme="labs" style="--stagger:0.00s">
+                    <div class="card-art art-labs">
+                        <svg class="card-motif" aria-hidden="true"><use href="#m-labs"/></svg>
+                        <span class="card-ticker">ANT</span>
+                    </div>
                     <h2 class="card-name">Anthropic</h2>
                     <p class="card-desc">Frontier AI lab that develops the Claude family of models for consumers, developers and enterprises.</p>
                     <span class="card-theme"><i class="t-labs"></i>AI labs and compute</span>
                 </li>
-                <li class="card" data-theme="labs">
-                    <span class="card-ticker">WULF</span>
+                <li class="card reveal" data-theme="labs" style="--stagger:0.06s">
+                    <div class="card-art art-labs">
+                        <svg class="card-motif" aria-hidden="true"><use href="#m-labs"/></svg>
+                        <span class="card-ticker">WULF</span>
+                    </div>
                     <h2 class="card-name">TeraWulf</h2>
                     <p class="card-desc">Develops and owns data center campuses leased to AI labs and hyperscalers, including a long-term Anthropic lease in Kentucky.</p>
                     <span class="card-theme"><i class="t-labs"></i>AI labs and compute</span>
                 </li>
-                <li class="card" data-theme="labs">
-                    <span class="card-ticker">SPCX</span>
+                <li class="card reveal" data-theme="labs" style="--stagger:0.12s">
+                    <div class="card-art art-labs">
+                        <svg class="card-motif" aria-hidden="true"><use href="#m-labs"/></svg>
+                        <span class="card-ticker">SPCX</span>
+                    </div>
                     <h2 class="card-name">SpaceX</h2>
                     <p class="card-desc">Launch and satellite company that also rents large-scale AI compute to labs and hyperscalers on short-term contracts.</p>
                     <span class="card-theme"><i class="t-labs"></i>AI labs and compute</span>
                 </li>
-                <li class="card" data-theme="labs">
-                    <span class="card-ticker">GOOG</span>
+                <li class="card reveal" data-theme="labs" style="--stagger:0.18s">
+                    <div class="card-art art-labs">
+                        <svg class="card-motif" aria-hidden="true"><use href="#m-labs"/></svg>
+                        <span class="card-ticker">GOOG</span>
+                    </div>
                     <h2 class="card-name">Alphabet</h2>
                     <p class="card-desc">Parent of Google and developer of the Gemini models and TPU accelerators, which it now also sells to outside customers.</p>
                     <span class="card-theme"><i class="t-labs"></i>AI labs and compute</span>
                 </li>
-                <li class="card" data-theme="semis">
-                    <span class="card-ticker">SKHY</span>
+                <li class="card reveal" data-theme="semis" style="--stagger:0.24s">
+                    <div class="card-art art-semis">
+                        <svg class="card-motif" aria-hidden="true"><use href="#m-semis"/></svg>
+                        <span class="card-ticker">SKHY</span>
+                    </div>
                     <h2 class="card-name">SK hynix</h2>
                     <p class="card-desc">Leading supplier of high-bandwidth memory and DRAM for AI accelerators and servers.</p>
                     <span class="card-theme"><i class="t-semis"></i>Semiconductors and memory</span>
                 </li>
-                <li class="card" data-theme="semis">
-                    <span class="card-ticker">AMD</span>
+                <li class="card reveal" data-theme="semis" style="--stagger:0.00s">
+                    <div class="card-art art-semis">
+                        <svg class="card-motif" aria-hidden="true"><use href="#m-semis"/></svg>
+                        <span class="card-ticker">AMD</span>
+                    </div>
                     <h2 class="card-name">Advanced Micro Devices</h2>
                     <p class="card-desc">Designs CPUs and Instinct GPU accelerators for data centers, PCs and embedded systems.</p>
                     <span class="card-theme"><i class="t-semis"></i>Semiconductors and memory</span>
                 </li>
-                <li class="card" data-theme="security">
-                    <span class="card-ticker">PANW</span>
+                <li class="card reveal" data-theme="security" style="--stagger:0.06s">
+                    <div class="card-art art-security">
+                        <svg class="card-motif" aria-hidden="true"><use href="#m-security"/></svg>
+                        <span class="card-ticker">PANW</span>
+                    </div>
                     <h2 class="card-name">Palo Alto Networks</h2>
                     <p class="card-desc">Cybersecurity platform spanning network, cloud and AI security, including the shift to post-quantum encryption.</p>
                     <span class="card-theme"><i class="t-security"></i>AI security</span>
                 </li>
-                <li class="card" data-theme="diversifiers">
-                    <span class="card-ticker">NBIX</span>
+                <li class="card reveal" data-theme="diversifiers" style="--stagger:0.12s">
+                    <div class="card-art art-diversifiers">
+                        <svg class="card-motif" aria-hidden="true"><use href="#m-diversifiers"/></svg>
+                        <span class="card-ticker">NBIX</span>
+                    </div>
                     <h2 class="card-name">Neurocrine Biosciences</h2>
                     <p class="card-desc">Biopharmaceutical company whose medicines include Ingrezza, Crenessity and Vykat XR.</p>
                     <span class="card-theme"><i class="t-diversifiers"></i>Diversifiers</span>
                 </li>
-                <li class="card" data-theme="diversifiers">
-                    <span class="card-ticker">C</span>
+                <li class="card reveal" data-theme="diversifiers" style="--stagger:0.18s">
+                    <div class="card-art art-diversifiers">
+                        <svg class="card-motif" aria-hidden="true"><use href="#m-diversifiers"/></svg>
+                        <span class="card-ticker">C</span>
+                    </div>
                     <h2 class="card-name">Citigroup</h2>
                     <p class="card-desc">Global bank serving corporate, institutional and consumer clients.</p>
                     <span class="card-theme"><i class="t-diversifiers"></i>Diversifiers</span>
                 </li>
-                <li class="card" data-theme="diversifiers">
-                    <span class="card-ticker">MTRN</span>
+                <li class="card reveal" data-theme="diversifiers" style="--stagger:0.24s">
+                    <div class="card-art art-diversifiers">
+                        <svg class="card-motif" aria-hidden="true"><use href="#m-diversifiers"/></svg>
+                        <span class="card-ticker">MTRN</span>
+                    </div>
                     <h2 class="card-name">Materion</h2>
                     <p class="card-desc">Supplier of advanced materials used in semiconductors, aerospace, defense and energy.</p>
                     <span class="card-theme"><i class="t-diversifiers"></i>Diversifiers</span>
@@ -178,6 +239,23 @@
                 });
             });
         });
+    </script>
+    <script>
+        // Reveals blocks as they scroll into view
+        const revealables = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('in');
+                        io.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.18 });
+            revealables.forEach((el) => io.observe(el));
+        } else {
+            revealables.forEach((el) => el.classList.add('in'));
+        }
     </script>
 </body>
 </html>
