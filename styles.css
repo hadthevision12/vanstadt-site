@@ -2844,3 +2844,14 @@ a.letter-row .letter-status {
         grid-template-columns: 1fr;
     }
 }
+
+.footer-meta {
+    display: grid;
+    gap: 6px;
+    align-content: start;
+}
+
+.footer-city {
+    color: var(--white);
+    font-weight: 500;
+}
