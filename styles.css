@@ -968,14 +968,7 @@ button {
     align-self: stretch;
 }
 
-.photo img {
-    transform: scale(1.08);
-    transition: transform 1.6s cubic-bezier(0.2, 0.7, 0.2, 1);
-}
 
-.photo.in img {
-    transform: scale(1);
-}
 
 /* ---------- Stack diagram ---------- */
 .stack-grid {
@@ -1597,21 +1590,21 @@ body::after {
 
 .bp-layer.is-active .flow {
     opacity: 1;
-    animation: signal 2.4s calc(var(--k) * -0.35s) linear infinite;
+    animation: signal 4.8s calc(var(--k) * -0.7s) linear infinite;
 }
 
 .bp-layer.is-active .scan {
     opacity: 1;
-    animation: scan 3.6s ease-in-out infinite alternate;
+    animation: scan 7s ease-in-out infinite alternate;
 }
 
 .bp-layer.is-active .sensor {
-    animation: blink 2.4s calc(var(--k) * 0.4s) ease-in-out infinite;
+    animation: blink 4.4s calc(var(--k) * 0.7s) ease-in-out infinite;
 }
 
 .bp-layer.is-active .node-top,
 .bp-layer.is-active .rack-top {
-    animation: light 2.8s calc(var(--k) * 0.22s) ease-in-out infinite;
+    animation: light 5.2s calc(var(--k) * 0.4s) ease-in-out infinite;
 }
 
 .bp-layer.is-active .chip-top {
@@ -3394,4 +3387,371 @@ a.letter-row .letter-status {
     .sign-block img {
         height: 52px;
     }
+}
+
+/* ---------- Draftsman annotations on the blueprint ---------- */
+.anno-line {
+    fill: none;
+    stroke: rgba(255, 255, 255, 0.32);
+    stroke-width: 0.8;
+}
+
+.anno-dot {
+    fill: rgba(255, 255, 255, 0.5);
+}
+
+.anno-code,
+.anno-name,
+.anno-fig {
+    font-family: 'Architects Daughter', cursive;
+}
+
+.anno-code {
+    font-size: 13px;
+    fill: var(--gray);
+}
+
+.anno-name {
+    font-size: 18px;
+    fill: rgba(255, 255, 255, 0.72);
+}
+
+.anno-vert {
+    font-size: 14px;
+    fill: var(--gray);
+}
+
+.anno-fig {
+    font-size: 14px;
+    fill: var(--gray-dark);
+}
+
+.anno {
+    transition: opacity 0.9s ease;
+}
+
+.engine.has-active .anno[data-layer] {
+    opacity: 0.45;
+}
+
+.engine.has-active .anno[data-layer].is-active {
+    opacity: 1;
+}
+
+.anno.is-active .anno-name {
+    fill: var(--white);
+}
+
+.anno.is-active .anno-code {
+    fill: var(--klein-soft);
+}
+
+.anno.is-active .anno-line {
+    stroke: var(--klein-soft);
+}
+
+/* ---------- Klein pigment ---------- */
+.duo {
+    background: var(--klein) url(images/klein-pigment.jpg) center / cover;
+}
+
+.band-photo {
+    background: var(--klein) url(images/klein-pigment.jpg) center / cover;
+}
+
+.band-photo::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: radial-gradient(120% 90% at 20% 110%, rgba(0, 10, 50, 0.35) 0%, transparent 60%);
+}
+
+/* ---------- Slower, settling motion ---------- */
+.js .reveal {
+    transform: translateY(12px);
+    filter: blur(6px);
+    transition: opacity 1.4s ease, transform 1.6s cubic-bezier(0.2, 0.7, 0.2, 1), filter 1.4s ease;
+}
+
+.js .reveal.in {
+    filter: none;
+}
+
+@keyframes rise {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+        filter: blur(8px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+        filter: none;
+    }
+}
+
+.hero-title {
+    animation-duration: 1.8s;
+}
+
+.hero-sub {
+    animation-duration: 1.8s;
+    animation-delay: 0.35s;
+}
+
+.hero-actions {
+    animation-duration: 1.8s;
+    animation-delay: 0.6s;
+}
+
+/* Photographs drift slowly as the page scrolls */
+.drift img {
+    will-change: transform;
+    transform: translate3d(0, var(--drift, 0px), 0) scale(1.08);
+}
+
+/* ---------- The letter on paper ---------- */
+.letter-paper {
+    background: #F7F7F4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    color: #141414;
+}
+
+.letter-paper .letter-toc p,
+.letter-paper .letter-toc a {
+    color: #7A7A7A;
+}
+
+.letter-paper .letter-toc ol {
+    border-left-color: #DCDCD6;
+}
+
+.letter-paper .letter-toc a:hover,
+.letter-paper .letter-toc a[aria-current] {
+    color: #0B0B0B;
+}
+
+.letter-paper .letter-toc a[aria-current] {
+    border-left-color: var(--klein);
+}
+
+.letter-paper .letter-toc a span {
+    color: #A0A0A0;
+}
+
+.letter-paper .toc-pdf {
+    color: #0B0B0B;
+    border-color: #D6D6D0;
+}
+
+.letter-paper .toc-pdf:hover {
+    color: var(--white);
+}
+
+.letter-paper .letter-body h2,
+.letter-paper .letter-body .letter-lead,
+.letter-paper .letter-body .letter-salutation,
+.letter-paper .letter-quote,
+.letter-paper .lc-title,
+.letter-paper .letter-variants h3,
+.letter-paper .letter-risks h3 {
+    color: #0B0B0B;
+}
+
+.letter-paper .letter-body p {
+    color: #33332F;
+}
+
+.letter-paper .letter-body a {
+    color: var(--klein);
+    text-decoration-color: rgba(0, 47, 167, 0.35);
+}
+
+.letter-paper .sec-num,
+.letter-paper .lc-num,
+.letter-paper .letter-exhibit figcaption b,
+.letter-paper .lv-head {
+    color: var(--klein);
+}
+
+.letter-paper .letter-quote {
+    border-left-color: var(--klein);
+}
+
+.letter-paper .sidenote {
+    background: transparent;
+    border-left-color: var(--klein);
+    color: #66665F;
+}
+
+.letter-paper .letter-convictions {
+    background: #EDEFF6;
+    border-color: #E1E4EE;
+}
+
+.letter-paper .letter-convictions li {
+    color: #4A4A45;
+    border-top-color: #DCE0EC;
+}
+
+.letter-paper .letter-convictions li::before,
+.letter-paper .letter-convictions b {
+    color: #0B0B0B;
+}
+
+.letter-paper .letter-convictions li::before {
+    color: var(--klein);
+}
+
+.letter-paper .letter-contents,
+.letter-paper .letter-contents li,
+.letter-paper .letter-variants,
+.letter-paper .letter-variants li,
+.letter-paper .letter-sign {
+    border-color: #DCDCD6;
+}
+
+.letter-paper .letter-contents p,
+.letter-paper .letter-variants em {
+    color: #77776F;
+}
+
+.letter-paper .letter-body .letter-contents a {
+    color: #0B0B0B;
+}
+
+.letter-paper .letter-variants p span {
+    color: #9A9A92;
+}
+
+.letter-paper .letter-variants p:last-child span {
+    color: var(--klein);
+}
+
+.letter-paper .letter-body .letter-variants p:last-child {
+    color: #0B0B0B;
+}
+
+.letter-paper .letter-exhibit {
+    background: #FFFFFF;
+    border-color: #E4E4DE;
+}
+
+.letter-paper .letter-exhibit figcaption {
+    color: #77776F;
+}
+
+.letter-paper .ex-table th,
+.letter-paper .ex-table td {
+    border-bottom-color: #ECECE6;
+}
+
+.letter-paper .ex-table thead th {
+    color: #8A8A82;
+}
+
+.letter-paper .ex-table tbody th {
+    color: #0B0B0B;
+}
+
+.letter-paper .ex-table td {
+    color: #3E3E39;
+}
+
+.letter-paper .ex-table td:nth-child(3) {
+    color: var(--klein);
+}
+
+.letter-paper .letter-risks div {
+    background: #EDEFF6;
+    border-color: #E1E4EE;
+}
+
+.letter-paper .letter-body .letter-risks p {
+    color: #55554F;
+}
+
+.letter-paper .letter-sign {
+    color: #77776F;
+}
+
+.letter-paper .letter-sign img.sig {
+    height: 80px;
+}
+
+.letter-paper .letter-body .letter-disclaimer {
+    color: #8A8A82;
+}
+
+/* blueprint in dark ink on paper */
+.letter-paper .plate-top,
+.letter-paper .plate-side,
+.letter-paper .prism-side,
+.letter-paper .prism-top {
+    fill: #FFFFFF;
+    stroke: #1A1A1A;
+}
+
+.letter-paper .plate-side {
+    stroke: #77776F;
+}
+
+.letter-paper .grid {
+    stroke: #C9CFDD;
+}
+
+.letter-paper .ext {
+    stroke: #E6E8EE;
+}
+
+.letter-paper .hole {
+    stroke: #77776F;
+}
+
+.letter-paper .line {
+    stroke: #2A2A2A;
+}
+
+.letter-paper .line.faint {
+    stroke: #9AA0AE;
+}
+
+.letter-paper .accent {
+    stroke: var(--klein);
+}
+
+.letter-paper .via,
+.letter-paper .sensor {
+    fill: var(--klein);
+}
+
+.letter-paper .die,
+.letter-paper .chip-top {
+    fill: rgba(0, 47, 167, 0.15);
+}
+
+.letter-paper .anno-line {
+    stroke: #8A8F9C;
+}
+
+.letter-paper .anno-dot {
+    fill: #8A8F9C;
+}
+
+.letter-paper .anno-name {
+    fill: #1A1A1A;
+}
+
+.letter-paper .anno-code {
+    fill: var(--klein);
+}
+
+.letter-paper .anno-fig,
+.letter-paper .anno-vert {
+    fill: #8A8F9C;
+}
+
+.letter-paper .flow,
+.letter-paper .scan {
+    display: none;
 }
