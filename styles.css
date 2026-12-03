@@ -266,7 +266,7 @@ button {
 
 .hero-sub {
     margin-top: 32px;
-    max-width: 34em;
+    max-width: 37em;
     font-size: clamp(17px, 1.5vw, 20px);
     line-height: 1.55;
     color: rgba(255, 255, 255, 0.78);
@@ -2376,7 +2376,7 @@ a.letter-row .letter-status {
 
 .letter-layout {
     display: grid;
-    grid-template-columns: 220px minmax(0, 1fr);
+    grid-template-columns: 200px minmax(0, 1fr);
     gap: clamp(40px, 7vw, 120px);
     padding-top: clamp(64px, 8vw, 110px);
     padding-bottom: clamp(80px, 10vw, 140px);
@@ -2422,7 +2422,7 @@ a.letter-row .letter-status {
 }
 
 .letter-body {
-    max-width: 44em;
+    max-width: 40em;
     min-width: 0;
 }
 
@@ -2691,5 +2691,156 @@ a.letter-row .letter-status {
 
     .letter-body p {
         font-size: 17px;
+    }
+}
+
+/* ---------- Letter: fund-letter conventions ---------- */
+.letter-epigraphs {
+    border-bottom: 1px solid var(--line-dark);
+    padding: clamp(48px, 6vw, 80px) 0;
+}
+
+.letter-epigraphs .wrap {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(24px, 4vw, 56px);
+}
+
+.letter-epigraphs blockquote {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(19px, 1.6vw, 23px);
+    letter-spacing: -0.02em;
+    line-height: 1.35;
+    color: var(--white);
+}
+
+.letter-epigraphs figcaption {
+    margin-top: 14px;
+    font-size: 14px;
+    color: var(--gray);
+}
+
+.letter-epigraphs cite {
+    font-style: italic;
+}
+
+.letter-body .letter-salutation {
+    font-size: 18px;
+    color: var(--white);
+    margin-bottom: 18px;
+}
+
+.letter-contents {
+    list-style: none;
+    margin-top: 24px;
+    border-top: 1px solid var(--line-dark);
+}
+
+.letter-contents li {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line-dark);
+}
+
+.letter-contents a {
+    display: flex;
+    gap: 14px;
+    align-items: baseline;
+    text-decoration: none;
+}
+
+.letter-body .letter-contents a {
+    color: var(--white);
+}
+
+.lc-num {
+    min-width: 34px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--klein-soft);
+    font-variant-numeric: tabular-nums;
+}
+
+.lc-title {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 21px;
+    letter-spacing: -0.02em;
+    transition: color 0.2s ease;
+}
+
+.letter-contents a:hover .lc-title {
+    color: var(--klein-soft);
+}
+
+.letter-body .letter-contents p {
+    margin: 6px 0 0 48px;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--gray);
+}
+
+.sec-num {
+    color: var(--klein-soft);
+    margin-right: 6px;
+}
+
+.letter-toc a span {
+    color: var(--gray-dark);
+}
+
+/* Margin notes: in the right margin on wide screens, inline asides otherwise */
+.sidenote {
+    display: block;
+    margin: 18px 0;
+    padding: 14px 16px;
+    border-left: 2px solid #2A3D7A;
+    background: #090909;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--gray);
+}
+
+@media (min-width: 1280px) {
+    .letter-body {
+        position: relative;
+    }
+
+    .sidenote {
+        float: right;
+        clear: right;
+        width: 220px;
+        margin: 4px -272px 16px 0;
+        padding: 0 0 0 14px;
+        background: none;
+        font-size: 13px;
+    }
+}
+
+.ex-table .num {
+    text-align: right;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+    padding-right: 0;
+    padding-left: 16px;
+}
+
+.ex-table-perf tbody td {
+    color: var(--white);
+}
+
+.ex-table-perf tbody td:nth-child(3) {
+    color: var(--gray);
+}
+
+.ex-table-perf .row-fund th,
+.ex-table-perf .row-fund td {
+    border-top: 1px solid #2A2A2A;
+    color: var(--klein-soft);
+}
+
+@media (max-width: 960px) {
+    .letter-epigraphs .wrap {
+        grid-template-columns: 1fr;
     }
 }

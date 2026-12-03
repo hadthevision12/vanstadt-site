@@ -42,64 +42,113 @@
                 <div class="wrap letter-cover-body">
                     <p class="letter-kicker">Letter 1 <span>December 2026</span></p>
                     <h1 class="letter-title">Inception.</h1>
-                    <p class="letter-dek">Why Vanstadt exists, what it owns, how it could be wrong, and how we will keep score.</p>
+                    <p class="letter-dek">One view, ten positions, a back-test we do not trust, and the ways we could lose money.</p>
                 </div>
             </header>
 
-            <div class="letter-figures">
+            <section class="letter-epigraphs" aria-label="Epigraphs">
                 <div class="wrap">
-                    <dl>
-                        <div><dt>Positions</dt><dd>10</dd></div>
-                        <div><dt>Layers of the AI stack</dt><dd>4</dd></div>
-                        <div><dt>Leverage</dt><dd>None</dd></div>
-                        <div><dt>Largest allowed position</dt><dd>25%</dd></div>
-                    </dl>
+                    <figure>
+                        <blockquote>&ldquo;How did you go bankrupt?&rdquo; &ldquo;Two ways. Gradually, then suddenly.&rdquo;</blockquote>
+                        <figcaption>Ernest Hemingway, <cite>The Sun Also Rises</cite> (1926)</figcaption>
+                    </figure>
+                    <figure>
+                        <blockquote>&ldquo;You can&rsquo;t predict. You can prepare.&rdquo;</blockquote>
+                        <figcaption>Howard Marks</figcaption>
+                    </figure>
+                    <figure>
+                        <blockquote>&ldquo;When the facts change, I change my mind.&rdquo;</blockquote>
+                        <figcaption>John Maynard Keynes (attributed)</figcaption>
+                    </figure>
                 </div>
-            </div>
+            </section>
 
             <div class="wrap letter-layout">
                 <nav class="letter-toc" aria-label="Contents">
                     <p>Contents</p>
                     <ol>
-                        <li><a href="#why">Why we write</a></li>
-                        <li><a href="#view">The view</a></li>
-                        <li><a href="#build">How the portfolio is built</a></li>
-                        <li><a href="#positions">The positions</a></li>
-                        <li><a href="#backtest">A back-test, and why it flatters us</a></li>
-                        <li><a href="#wrong">How we could be wrong</a></li>
-                        <li><a href="#next">What comes next</a></li>
+                        <li><a href="#open">Opening</a></li>
+                        <li><a href="#gap"><span>I.</span> The gap</a></li>
+                        <li><a href="#book"><span>II.</span> The book</a></li>
+                        <li><a href="#positions"><span>III.</span> The positions</a></li>
+                        <li><a href="#backtest"><span>IV.</span> A back-test we do not trust</a></li>
+                        <li><a href="#lose"><span>V.</span> How we lose money</a></li>
+                        <li><a href="#score"><span>VI.</span> Keeping score</a></li>
                     </ol>
                 </nav>
 
                 <div class="letter-body">
-                    <section id="why">
-                        <h2>Why we write</h2>
-                        <p class="letter-lead">This is the first letter from Vanstadt Capital. The fund invests only its principal's own capital, so these letters are not a pitch. They are a record.</p>
-                        <p>Every quarter we will write down what we own, why we own it and what would make us sell, and we will publish it before we know how it turns out. Most investment views are remembered more kindly than they deserve. Writing them down, with a date, is the simplest way to stop that from happening.</p>
-                        <p>Each letter will also report at least one thing we got wrong. A track record without mistakes in it is not a track record anyone should believe.</p>
+                    <section id="open">
+                        <p class="letter-salutation">Dear Readers,</p>
+                        <p class="letter-lead">Vanstadt Capital starts investing this month with one view and ten positions.</p>
+                        <p>The view is that AI is improving faster than markets are willing to price, and that the near-term winners are the companies that control what the build-out runs short of: memory, compute, power and security. The positions are on our <a href="portfolio.html">portfolio page</a>, each with a written thesis and a written reason to sell.</p>
+                        <p>The fund invests only its principal&rsquo;s own capital. Nobody is paying us, so these letters are not a pitch. They are a record, written before we know how things turn out, so that the record can be checked later.<span class="sidenote" role="note">We will not edit past letters. If a view ages badly, the correction goes in the next letter, not into the archive.</span> Most investment views are remembered more kindly than they deserve. Writing them down with a date is the cheapest cure we know.</p>
+                        <p>Every letter will report results against the S&amp;P 500, and at least one thing we got wrong. This one has no results yet. It has a view, a book, a back-test we do not put much weight on, and a list of the ways we could lose money.</p>
+                        <figure class="letter-exhibit ex-perf-table">
+                            <figcaption><b>Table 1</b> Performance</figcaption>
+                            <div class="ex-table-wrap">
+                                <table class="ex-table ex-table-perf">
+                                    <thead><tr><th scope="col">Hypothetical: today&rsquo;s holdings, back-tested</th><th scope="col" class="num">Holdings</th><th scope="col" class="num">S&amp;P 500</th><th scope="col" class="num">Difference</th></tr></thead>
+                                    <tbody>
+                                <tr><th scope="row">2025</th><td class="num">+58.1%</td><td class="num">+17.7%</td><td class="num">+40.4 pts</td></tr>
+                                <tr><th scope="row">2026 to date</th><td class="num">+57.3%</td><td class="num">+9.2%</td><td class="num">+48.1 pts</td></tr>
+                                <tr><th scope="row">Since January 2025</th><td class="num">+148.8%</td><td class="num">+28.6%</td><td class="num">+120.2 pts</td></tr>
+                                        <tr class="row-fund"><th scope="row">Vanstadt Capital since inception</th><td class="num" colspan="3">Begins December 2026</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <p class="ex-note">Holdings figures are hypothetical: equal weights, rebalanced monthly, dividends included. See section IV for why they flatter us.</p>
+                        </figure>
+                        <p>Each section stands on its own, so read it in any order.</p>
+                        <ol class="letter-contents">
+                            <li>
+                                <a href="#gap"><span class="lc-num">I.</span><span class="lc-title">The gap</span></a>
+                                <p>The builders expect a step change in capability. The market is pricing fatigue. We think the distance between those two views is the opportunity.</p>
+                            </li>
+                            <li>
+                                <a href="#book"><span class="lc-num">II.</span><span class="lc-title">The book</span></a>
+                                <p>Seven positions across four layers of the AI stack, three outside it on purpose, and plain rules on size and leverage.</p>
+                            </li>
+                            <li>
+                                <a href="#positions"><span class="lc-num">III.</span><span class="lc-title">The positions</span></a>
+                                <p>Ten companies, one line each. The full theses and sell criteria are public.</p>
+                            </li>
+                            <li>
+                                <a href="#backtest"><span class="lc-num">IV.</span><span class="lc-title">A back-test we do not trust</span></a>
+                                <p>Today's holdings would have returned +148.8% since January 2025, against +28.6% for the index. Why that number flatters us, and what it says about the ride.</p>
+                            </li>
+                            <li>
+                                <a href="#lose"><span class="lc-num">V.</span><span class="lc-title">How we lose money</span></a>
+                                <p>A pre-mortem. It is December 2027 and the fund is down by half. Here is what most likely happened.</p>
+                            </li>
+                            <li>
+                                <a href="#score"><span class="lc-num">VI.</span><span class="lc-title">Keeping score</span></a>
+                                <p>What every letter will contain, and how to hold us to it.</p>
+                            </li>
+                        </ol>
                     </section>
 
-                    <section id="view">
-                        <h2>The view</h2>
-                        <p>Our core view is simple to state and hard to act on: AI capability is improving faster than markets expect, and each new generation of models needs more of everything underneath it. More chips, more memory, more power and more protection.</p>
-                        <p>That spending falls on a small number of companies that control what the build-out cannot do without. In the near term, those are the businesses most likely to turn AI progress into cash, because their customers have no choice but to pay.</p>
-                        <blockquote class="letter-quote">We do not try to guess which AI applications will win. We own what every one of them has to buy.</blockquote>
-                        <p>Markets tend to price each stage of a technology cycle separately: first the chips, then memory, then power and capacity. Part of our job is to recognize which constraint is still underpriced, and to move on from the ones that no longer are.</p>
+                    <section id="gap">
+                        <h2><span class="sec-num">I.</span> The gap</h2>
+                        <p>Spend a week with people who build AI models and you come away believing the next two years will bring more progress than the last five. Spend a week with people who price AI stocks and you come away with something closer to fatigue: spending has peaked, agents are saturating, the trade is crowded. Both groups are smart. They cannot both be right.</p>
+                        <p>We side with the builders on direction and with the skeptics on price. We think capability keeps compounding, and that each model generation needs more chips, more memory, more power and more protection than the one before it. That spending lands on a short list of companies that control the constraints, and their customers do not get to say no.</p>
+                        <blockquote class="letter-quote">We do not try to pick which AI applications win. We own what every one of them has to buy.</blockquote>
+                        <p>Markets tend to price a technology cycle one stage at a time: the chips first, then memory, then power, then the capacity to run it all.<span class="sidenote" role="note">2026 was a clean example. AI stocks fell hard in July while the people building the models kept raising their expectations. We read that as a gap, not a verdict.</span> Our job is to work out which constraint is still cheap, and to leave the ones that no longer are. Being early is fine. Being early and forced to sell is not.</p>
                     </section>
 
-                    <section id="build">
-                        <h2>How the portfolio is built</h2>
-                        <p>Seven positions map onto four layers of the AI stack, from the silicon at the base to the security around the top. Three more sit outside the stack on purpose: their results depend on prescriptions, credit and industrial demand rather than on AI spending, which gives the portfolio somewhere to stand if the AI trade breaks.</p>
+                    <section id="book">
+                        <h2><span class="sec-num">II.</span> The book</h2>
+                        <p>Seven positions map onto four layers of the AI stack, from the silicon at the base to the security around the top. Three sit outside the stack on purpose. Their results depend on prescriptions, credit and industrial demand, not on AI budgets, which gives the book somewhere to stand if the AI trade breaks.</p>
                         <figure class="letter-exhibit ex-stack">
                             <figcaption><b>Exhibit 1</b> The four layers of the build-out</figcaption>
                             <div class="ex-stack-art"><svg class="engine-svg" viewBox="0 0 600 859" role="img" aria-label="Exploded diagram of the four layers of the AI build-out: security, models, compute and silicon"><g class="bp-layer" data-layer="silicon"><path class="ext" d="M248.0,496.0 L611.8,706.0 M352.0,496.0 L-11.8,706.0 M-11.8,646.0 L352.0,856.0 M611.8,646.0 L248.0,856.0"/><polygon class="plate-side" points="559.8,676.0 300.0,826.0 300.0,835.0 559.8,685.0"/><polygon class="plate-side" points="40.2,676.0 300.0,826.0 300.0,835.0 40.2,685.0"/><polygon class="plate-top" points="300.0,526.0 559.8,676.0 300.0,826.0 40.2,676.0"/><path class="grid" d="M326.0,541.0 L66.2,691.0 M274.0,541.0 L533.8,691.0 M352.0,556.0 L92.2,706.0 M248.0,556.0 L507.8,706.0 M377.9,571.0 L118.1,721.0 M222.1,571.0 L481.9,721.0 M403.9,586.0 L144.1,736.0 M196.1,586.0 L455.9,736.0 M429.9,601.0 L170.1,751.0 M170.1,601.0 L429.9,751.0 M455.9,616.0 L196.1,766.0 M144.1,616.0 L403.9,766.0 M481.9,631.0 L222.1,781.0 M118.1,631.0 L377.9,781.0 M507.8,646.0 L248.0,796.0 M92.2,646.0 L352.0,796.0 M533.8,661.0 L274.0,811.0 M66.2,661.0 L326.0,811.0"/><ellipse class="hole" cx="300.0" cy="540.0" rx="5.5" ry="3.2"/><ellipse class="hole" cx="535.6" cy="676.0" rx="5.5" ry="3.2"/><ellipse class="hole" cx="300.0" cy="812.0" rx="5.5" ry="3.2"/><ellipse class="hole" cx="64.4" cy="676.0" rx="5.5" ry="3.2"/><path class="line faint" d="M282.7,646.0 L248.0,626.0 308.7,591.0 282.7,576.0"/><path class="flow" style="--k:0" d="M282.7,646.0 L248.0,626.0 308.7,591.0 282.7,576.0" pathLength="100"/><circle class="via" cx="282.7" cy="576.0" r="2.6"/><path class="line faint" d="M248.0,666.0 L204.7,641.0 152.8,671.0 135.5,661.0"/><path class="flow" style="--k:1" d="M248.0,666.0 L204.7,641.0 152.8,671.0 135.5,661.0" pathLength="100"/><circle class="via" cx="135.5" cy="661.0" r="2.6"/><path class="line faint" d="M317.3,646.0 L360.6,621.0 403.9,646.0 421.2,636.0"/><path class="flow" style="--k:2" d="M317.3,646.0 L360.6,621.0 403.9,646.0 421.2,636.0" pathLength="100"/><circle class="via" cx="421.2" cy="636.0" r="2.6"/><path class="line faint" d="M352.0,666.0 L377.9,651.0 447.2,691.0 455.9,696.0"/><path class="flow" style="--k:3" d="M352.0,666.0 L377.9,651.0 447.2,691.0 455.9,696.0" pathLength="100"/><circle class="via" cx="455.9" cy="696.0" r="2.6"/><path class="line faint" d="M334.6,696.0 L377.9,721.0 403.9,706.0 421.2,716.0"/><path class="flow" style="--k:4" d="M334.6,696.0 L377.9,721.0 403.9,706.0 421.2,716.0" pathLength="100"/><circle class="via" cx="421.2" cy="716.0" r="2.6"/><path class="line faint" d="M313.0,708.5 L347.6,728.5 291.3,761.0 317.3,776.0"/><path class="flow" style="--k:5" d="M313.0,708.5 L347.6,728.5 291.3,761.0 317.3,776.0" pathLength="100"/><circle class="via" cx="317.3" cy="776.0" r="2.6"/><path class="line faint" d="M265.4,696.0 L213.4,726.0 170.1,701.0 161.4,706.0"/><path class="flow" style="--k:6" d="M265.4,696.0 L213.4,726.0 170.1,701.0 161.4,706.0" pathLength="100"/><circle class="via" cx="161.4" cy="706.0" r="2.6"/><path class="line faint" d="M287.0,708.5 L252.4,728.5 274.0,741.0 248.0,756.0"/><path class="flow" style="--k:7" d="M287.0,708.5 L252.4,728.5 274.0,741.0 248.0,756.0" pathLength="100"/><circle class="via" cx="248.0" cy="756.0" r="2.6"/><path class="line" d="M305.2,639.0 L312.1,635.0 M235.9,679.0 L229.0,683.0 M294.8,639.0 L287.9,635.0 M364.1,679.0 L371.0,683.0 M317.3,646.0 L324.2,642.0 M248.0,686.0 L241.1,690.0 M282.7,646.0 L275.8,642.0 M352.0,686.0 L358.9,690.0 M329.4,653.0 L336.4,649.0 M260.2,693.0 L253.2,697.0 M270.6,653.0 L263.6,649.0 M339.8,693.0 L346.8,697.0 M341.6,660.0 L348.5,656.0 M272.3,700.0 L265.4,704.0 M258.4,660.0 L251.5,656.0 M327.7,700.0 L334.6,704.0 M353.7,667.0 L360.6,663.0 M284.4,707.0 L277.5,711.0 M246.3,667.0 L239.4,663.0 M315.6,707.0 L322.5,711.0 M365.8,674.0 L372.7,670.0 M296.5,714.0 L289.6,718.0 M234.2,674.0 L227.3,670.0 M303.5,714.0 L310.4,718.0"/><g class="prism chip"><polygon class="prism-side" points="369.3,662.0 300.0,702.0 300.0,716.0 369.3,676.0"/><polygon class="prism-side" points="230.7,662.0 300.0,702.0 300.0,716.0 230.7,676.0"/><polygon class="prism-top chip-top" points="300.0,622.0 369.3,662.0 300.0,702.0 230.7,662.0"/></g><polygon class="accent die" points="300.0,640.0 338.1,662.0 300.0,684.0 261.9,662.0"/></g><g class="bp-layer" data-layer="compute"><path class="ext" d="M248.0,328.0 L611.8,538.0 M352.0,328.0 L-11.8,538.0 M-11.8,478.0 L352.0,688.0 M611.8,478.0 L248.0,688.0"/><polygon class="plate-side" points="559.8,508.0 300.0,658.0 300.0,667.0 559.8,517.0"/><polygon class="plate-side" points="40.2,508.0 300.0,658.0 300.0,667.0 40.2,517.0"/><polygon class="plate-top" points="300.0,358.0 559.8,508.0 300.0,658.0 40.2,508.0"/><path class="grid" d="M326.0,373.0 L66.2,523.0 M274.0,373.0 L533.8,523.0 M352.0,388.0 L92.2,538.0 M248.0,388.0 L507.8,538.0 M377.9,403.0 L118.1,553.0 M222.1,403.0 L481.9,553.0 M403.9,418.0 L144.1,568.0 M196.1,418.0 L455.9,568.0 M429.9,433.0 L170.1,583.0 M170.1,433.0 L429.9,583.0 M455.9,448.0 L196.1,598.0 M144.1,448.0 L403.9,598.0 M481.9,463.0 L222.1,613.0 M118.1,463.0 L377.9,613.0 M507.8,478.0 L248.0,628.0 M92.2,478.0 L352.0,628.0 M533.8,493.0 L274.0,643.0 M66.2,493.0 L326.0,643.0"/><ellipse class="hole" cx="300.0" cy="372.0" rx="5.5" ry="3.2"/><ellipse class="hole" cx="535.6" cy="508.0" rx="5.5" ry="3.2"/><ellipse class="hole" cx="300.0" cy="644.0" rx="5.5" ry="3.2"/><ellipse class="hole" cx="64.4" cy="508.0" rx="5.5" ry="3.2"/><path class="line" d="M92.2,508.0 L300.0,628.0"/><path class="line faint" d="M258.4,434.0 L431.6,534.0"/><path class="line faint" d="M431.6,534.0 L440.3,539.0 293.1,624.0"/><path class="flow" style="--k:0" d="M431.6,534.0 L440.3,539.0 293.1,624.0" pathLength="100"/><g class="prism rack" style="--k:0"><polygon class="prism-side" points="313.9,416.0 294.8,427.0 294.8,447.0 313.9,436.0"/><polygon class="prism-side" points="265.4,410.0 294.8,427.0 294.8,447.0 265.4,430.0"/><polygon class="prism-top rack-top" points="284.4,399.0 313.9,416.0 294.8,427.0 265.4,410.0"/></g><g class="prism rack" style="--k:1"><polygon class="prism-side" points="357.2,441.0 338.1,452.0 338.1,472.0 357.2,461.0"/><polygon class="prism-side" points="308.7,435.0 338.1,452.0 338.1,472.0 308.7,455.0"/><polygon class="prism-top rack-top" points="327.7,424.0 357.2,441.0 338.1,452.0 308.7,435.0"/></g><g class="prism rack" style="--k:2"><polygon class="prism-side" points="400.5,466.0 381.4,477.0 381.4,497.0 400.5,486.0"/><polygon class="prism-side" points="352.0,460.0 381.4,477.0 381.4,497.0 352.0,480.0"/><polygon class="prism-top rack-top" points="371.0,449.0 400.5,466.0 381.4,477.0 352.0,460.0"/></g><g class="prism rack" style="--k:3"><polygon class="prism-side" points="443.8,491.0 424.7,502.0 424.7,522.0 443.8,511.0"/><polygon class="prism-side" points="395.3,485.0 424.7,502.0 424.7,522.0 395.3,505.0"/><polygon class="prism-top rack-top" points="414.3,474.0 443.8,491.0 424.7,502.0 395.3,485.0"/></g><path class="line faint" d="M202.1,466.5 L375.3,566.5"/><path class="line faint" d="M375.3,566.5 L384.0,571.5 293.1,624.0"/><path class="flow" style="--k:1" d="M375.3,566.5 L384.0,571.5 293.1,624.0" pathLength="100"/><g class="prism rack" style="--k:4"><polygon class="prism-side" points="257.6,448.5 238.5,459.5 238.5,479.5 257.6,468.5"/><polygon class="prism-side" points="209.1,442.5 238.5,459.5 238.5,479.5 209.1,462.5"/><polygon class="prism-top rack-top" points="228.1,431.5 257.6,448.5 238.5,459.5 209.1,442.5"/></g><g class="prism rack" style="--k:5"><polygon class="prism-side" points="300.9,473.5 281.8,484.5 281.8,504.5 300.9,493.5"/><polygon class="prism-side" points="252.4,467.5 281.8,484.5 281.8,504.5 252.4,487.5"/><polygon class="prism-top rack-top" points="271.4,456.5 300.9,473.5 281.8,484.5 252.4,467.5"/></g><g class="prism rack" style="--k:6"><polygon class="prism-side" points="344.2,498.5 325.1,509.5 325.1,529.5 344.2,518.5"/><polygon class="prism-side" points="295.7,492.5 325.1,509.5 325.1,529.5 295.7,512.5"/><polygon class="prism-top rack-top" points="314.7,481.5 344.2,498.5 325.1,509.5 295.7,492.5"/></g><g class="prism rack" style="--k:7"><polygon class="prism-side" points="387.5,523.5 368.4,534.5 368.4,554.5 387.5,543.5"/><polygon class="prism-side" points="339.0,517.5 368.4,534.5 368.4,554.5 339.0,537.5"/><polygon class="prism-top rack-top" points="358.0,506.5 387.5,523.5 368.4,534.5 339.0,517.5"/></g><path class="line faint" d="M145.9,499.0 L319.1,599.0"/><path class="line faint" d="M319.1,599.0 L327.7,604.0 293.1,624.0"/><path class="flow" style="--k:2" d="M319.1,599.0 L327.7,604.0 293.1,624.0" pathLength="100"/><g class="prism rack" style="--k:8"><polygon class="prism-side" points="201.3,481.0 182.2,492.0 182.2,512.0 201.3,501.0"/><polygon class="prism-side" points="152.8,475.0 182.2,492.0 182.2,512.0 152.8,495.0"/><polygon class="prism-top rack-top" points="171.8,464.0 201.3,481.0 182.2,492.0 152.8,475.0"/></g><g class="prism rack" style="--k:9"><polygon class="prism-side" points="244.6,506.0 225.5,517.0 225.5,537.0 244.6,526.0"/><polygon class="prism-side" points="196.1,500.0 225.5,517.0 225.5,537.0 196.1,520.0"/><polygon class="prism-top rack-top" points="215.1,489.0 244.6,506.0 225.5,517.0 196.1,500.0"/></g><g class="prism rack" style="--k:10"><polygon class="prism-side" points="287.9,531.0 268.8,542.0 268.8,562.0 287.9,551.0"/><polygon class="prism-side" points="239.4,525.0 268.8,542.0 268.8,562.0 239.4,545.0"/><polygon class="prism-top rack-top" points="258.4,514.0 287.9,531.0 268.8,542.0 239.4,525.0"/></g><g class="prism rack" style="--k:11"><polygon class="prism-side" points="331.2,556.0 312.1,567.0 312.1,587.0 331.2,576.0"/><polygon class="prism-side" points="282.7,550.0 312.1,567.0 312.1,587.0 282.7,570.0"/><polygon class="prism-top rack-top" points="301.7,539.0 331.2,556.0 312.1,567.0 282.7,550.0"/></g></g><g class="bp-layer" data-layer="models"><path class="ext" d="M248.0,160.0 L611.8,370.0 M352.0,160.0 L-11.8,370.0 M-11.8,310.0 L352.0,520.0 M611.8,310.0 L248.0,520.0"/><polygon class="plate-side" points="559.8,340.0 300.0,490.0 300.0,499.0 559.8,349.0"/><polygon class="plate-side" points="40.2,340.0 300.0,490.0 300.0,499.0 40.2,349.0"/><polygon class="plate-top" points="300.0,190.0 559.8,340.0 300.0,490.0 40.2,340.0"/><path class="grid" d="M326.0,205.0 L66.2,355.0 M274.0,205.0 L533.8,355.0 M352.0,220.0 L92.2,370.0 M248.0,220.0 L507.8,370.0 M377.9,235.0 L118.1,385.0 M222.1,235.0 L481.9,385.0 M403.9,250.0 L144.1,400.0 M196.1,250.0 L455.9,400.0 M429.9,265.0 L170.1,415.0 M170.1,265.0 L429.9,415.0 M455.9,280.0 L196.1,430.0 M144.1,280.0 L403.9,430.0 M481.9,295.0 L222.1,445.0 M118.1,295.0 L377.9,445.0 M507.8,310.0 L248.0,460.0 M92.2,310.0 L352.0,460.0 M533.8,325.0 L274.0,475.0 M66.2,325.0 L326.0,475.0"/><ellipse class="hole" cx="300.0" cy="204.0" rx="5.5" ry="3.2"/><ellipse class="hole" cx="535.6" cy="340.0" rx="5.5" ry="3.2"/><ellipse class="hole" cx="300.0" cy="476.0" rx="5.5" ry="3.2"/><ellipse class="hole" cx="64.4" cy="340.0" rx="5.5" ry="3.2"/><path class="line faint" d="M291.3,265.0 C326.0,285.0 343.3,275.0 377.9,295.0"/><path class="flow" style="--k:0" d="M291.3,265.0 C326.0,285.0 343.3,275.0 377.9,295.0" pathLength="100"/><path class="line faint" d="M291.3,265.0 C326.0,285.0 291.3,305.0 326.0,325.0"/><path class="flow" style="--k:1" d="M291.3,265.0 C326.0,285.0 291.3,305.0 326.0,325.0" pathLength="100"/><path class="line faint" d="M291.3,265.0 C326.0,285.0 239.4,335.0 274.0,355.0"/><path class="flow" style="--k:2" d="M291.3,265.0 C326.0,285.0 239.4,335.0 274.0,355.0" pathLength="100"/><path class="line faint" d="M291.3,265.0 C326.0,285.0 187.4,365.0 222.1,385.0"/><path class="flow" style="--k:3" d="M291.3,265.0 C326.0,285.0 187.4,365.0 222.1,385.0" pathLength="100"/><path class="line faint" d="M230.7,300.0 C265.4,320.0 343.3,275.0 377.9,295.0"/><path class="flow" style="--k:4" d="M230.7,300.0 C265.4,320.0 343.3,275.0 377.9,295.0" pathLength="100"/><path class="line faint" d="M230.7,300.0 C265.4,320.0 291.3,305.0 326.0,325.0"/><path class="flow" style="--k:5" d="M230.7,300.0 C265.4,320.0 291.3,305.0 326.0,325.0" pathLength="100"/><path class="line faint" d="M230.7,300.0 C265.4,320.0 239.4,335.0 274.0,355.0"/><path class="flow" style="--k:6" d="M230.7,300.0 C265.4,320.0 239.4,335.0 274.0,355.0" pathLength="100"/><path class="line faint" d="M230.7,300.0 C265.4,320.0 187.4,365.0 222.1,385.0"/><path class="flow" style="--k:0" d="M230.7,300.0 C265.4,320.0 187.4,365.0 222.1,385.0" pathLength="100"/><path class="line faint" d="M170.1,335.0 C204.7,355.0 343.3,275.0 377.9,295.0"/><path class="flow" style="--k:1" d="M170.1,335.0 C204.7,355.0 343.3,275.0 377.9,295.0" pathLength="100"/><path class="line faint" d="M170.1,335.0 C204.7,355.0 291.3,305.0 326.0,325.0"/><path class="flow" style="--k:2" d="M170.1,335.0 C204.7,355.0 291.3,305.0 326.0,325.0" pathLength="100"/><path class="line faint" d="M170.1,335.0 C204.7,355.0 239.4,335.0 274.0,355.0"/><path class="flow" style="--k:3" d="M170.1,335.0 C204.7,355.0 239.4,335.0 274.0,355.0" pathLength="100"/><path class="line faint" d="M170.1,335.0 C204.7,355.0 187.4,365.0 222.1,385.0"/><path class="flow" style="--k:4" d="M170.1,335.0 C204.7,355.0 187.4,365.0 222.1,385.0" pathLength="100"/><path class="line faint" d="M377.9,295.0 C412.6,315.0 369.3,340.0 403.9,360.0"/><path class="flow" style="--k:5" d="M377.9,295.0 C412.6,315.0 369.3,340.0 403.9,360.0" pathLength="100"/><path class="line faint" d="M377.9,295.0 C412.6,315.0 300.0,380.0 334.6,400.0"/><path class="flow" style="--k:6" d="M377.9,295.0 C412.6,315.0 300.0,380.0 334.6,400.0" pathLength="100"/><path class="line faint" d="M326.0,325.0 C360.6,345.0 369.3,340.0 403.9,360.0"/><path class="flow" style="--k:0" d="M326.0,325.0 C360.6,345.0 369.3,340.0 403.9,360.0" pathLength="100"/><path class="line faint" d="M326.0,325.0 C360.6,345.0 300.0,380.0 334.6,400.0"/><path class="flow" style="--k:1" d="M326.0,325.0 C360.6,345.0 300.0,380.0 334.6,400.0" pathLength="100"/><path class="line faint" d="M274.0,355.0 C308.7,375.0 369.3,340.0 403.9,360.0"/><path class="flow" style="--k:2" d="M274.0,355.0 C308.7,375.0 369.3,340.0 403.9,360.0" pathLength="100"/><path class="line faint" d="M274.0,355.0 C308.7,375.0 300.0,380.0 334.6,400.0"/><path class="flow" style="--k:3" d="M274.0,355.0 C308.7,375.0 300.0,380.0 334.6,400.0" pathLength="100"/><path class="line faint" d="M222.1,385.0 C256.7,405.0 369.3,340.0 403.9,360.0"/><path class="flow" style="--k:4" d="M222.1,385.0 C256.7,405.0 369.3,340.0 403.9,360.0" pathLength="100"/><path class="line faint" d="M222.1,385.0 C256.7,405.0 300.0,380.0 334.6,400.0"/><path class="flow" style="--k:5" d="M222.1,385.0 C256.7,405.0 300.0,380.0 334.6,400.0" pathLength="100"/><g class="prism node" style="--k:0"><polygon class="prism-side" points="310.4,258.0 291.3,269.0 291.3,276.0 310.4,265.0"/><polygon class="prism-side" points="272.3,258.0 291.3,269.0 291.3,276.0 272.3,265.0"/><polygon class="prism-top node-top" points="291.3,247.0 310.4,258.0 291.3,269.0 272.3,258.0"/></g><g class="prism node" style="--k:1"><polygon class="prism-side" points="249.8,293.0 230.7,304.0 230.7,311.0 249.8,300.0"/><polygon class="prism-side" points="211.7,293.0 230.7,304.0 230.7,311.0 211.7,300.0"/><polygon class="prism-top node-top" points="230.7,282.0 249.8,293.0 230.7,304.0 211.7,293.0"/></g><g class="prism node" style="--k:2"><polygon class="prism-side" points="189.2,328.0 170.1,339.0 170.1,346.0 189.2,335.0"/><polygon class="prism-side" points="151.0,328.0 170.1,339.0 170.1,346.0 151.0,335.0"/><polygon class="prism-top node-top" points="170.1,317.0 189.2,328.0 170.1,339.0 151.0,328.0"/></g><g class="prism node" style="--k:3"><polygon class="prism-side" points="397.0,288.0 377.9,299.0 377.9,306.0 397.0,295.0"/><polygon class="prism-side" points="358.9,288.0 377.9,299.0 377.9,306.0 358.9,295.0"/><polygon class="prism-top node-top" points="377.9,277.0 397.0,288.0 377.9,299.0 358.9,288.0"/></g><g class="prism node" style="--k:4"><polygon class="prism-side" points="345.0,318.0 326.0,329.0 326.0,336.0 345.0,325.0"/><polygon class="prism-side" points="306.9,318.0 326.0,329.0 326.0,336.0 306.9,325.0"/><polygon class="prism-top node-top" points="326.0,307.0 345.0,318.0 326.0,329.0 306.9,318.0"/></g><g class="prism node" style="--k:5"><polygon class="prism-side" points="293.1,348.0 274.0,359.0 274.0,366.0 293.1,355.0"/><polygon class="prism-side" points="255.0,348.0 274.0,359.0 274.0,366.0 255.0,355.0"/><polygon class="prism-top node-top" points="274.0,337.0 293.1,348.0 274.0,359.0 255.0,348.0"/></g><g class="prism node" style="--k:6"><polygon class="prism-side" points="241.1,378.0 222.1,389.0 222.1,396.0 241.1,385.0"/><polygon class="prism-side" points="203.0,378.0 222.1,389.0 222.1,396.0 203.0,385.0"/><polygon class="prism-top node-top" points="222.1,367.0 241.1,378.0 222.1,389.0 203.0,378.0"/></g><g class="prism node" style="--k:6"><polygon class="prism-side" points="423.0,353.0 403.9,364.0 403.9,371.0 423.0,360.0"/><polygon class="prism-side" points="384.9,353.0 403.9,364.0 403.9,371.0 384.9,360.0"/><polygon class="prism-top node-top" points="403.9,342.0 423.0,353.0 403.9,364.0 384.9,353.0"/></g><g class="prism node" style="--k:7"><polygon class="prism-side" points="353.7,393.0 334.6,404.0 334.6,411.0 353.7,400.0"/><polygon class="prism-side" points="315.6,393.0 334.6,404.0 334.6,411.0 315.6,400.0"/><polygon class="prism-top node-top" points="334.6,382.0 353.7,393.0 334.6,404.0 315.6,393.0"/></g></g><g class="bp-layer" data-layer="security"><path class="ext" d="M248.0,-8.0 L611.8,202.0 M352.0,-8.0 L-11.8,202.0 M-11.8,142.0 L352.0,352.0 M611.8,142.0 L248.0,352.0"/><polygon class="plate-side" points="559.8,172.0 300.0,322.0 300.0,331.0 559.8,181.0"/><polygon class="plate-side" points="40.2,172.0 300.0,322.0 300.0,331.0 40.2,181.0"/><polygon class="plate-top" points="300.0,22.0 559.8,172.0 300.0,322.0 40.2,172.0"/><path class="grid" d="M326.0,37.0 L66.2,187.0 M274.0,37.0 L533.8,187.0 M352.0,52.0 L92.2,202.0 M248.0,52.0 L507.8,202.0 M377.9,67.0 L118.1,217.0 M222.1,67.0 L481.9,217.0 M403.9,82.0 L144.1,232.0 M196.1,82.0 L455.9,232.0 M429.9,97.0 L170.1,247.0 M170.1,97.0 L429.9,247.0 M455.9,112.0 L196.1,262.0 M144.1,112.0 L403.9,262.0 M481.9,127.0 L222.1,277.0 M118.1,127.0 L377.9,277.0 M507.8,142.0 L248.0,292.0 M92.2,142.0 L352.0,292.0 M533.8,157.0 L274.0,307.0 M66.2,157.0 L326.0,307.0"/><ellipse class="hole" cx="300.0" cy="36.0" rx="5.5" ry="3.2"/><ellipse class="hole" cx="535.6" cy="172.0" rx="5.5" ry="3.2"/><ellipse class="hole" cx="300.0" cy="308.0" rx="5.5" ry="3.2"/><ellipse class="hole" cx="64.4" cy="172.0" rx="5.5" ry="3.2"/><polygon class="line" points="300.0,62.0 490.5,172.0 300.0,282.0 109.5,172.0"/><polygon class="line faint" points="300.0,84.0 452.4,172.0 300.0,260.0 147.6,172.0" stroke-dasharray="3 5"/><path class="accent" d="M322.5,75.0 L300.0,62.0 277.5,75.0"/><path class="accent" d="M468.0,159.0 L490.5,172.0 468.0,185.0"/><path class="accent" d="M277.5,269.0 L300.0,282.0 322.5,269.0"/><path class="accent" d="M132.0,185.0 L109.5,172.0 132.0,159.0"/><circle class="sensor" style="--k:0" cx="277.5" cy="127.0" r="3.6"/><circle class="sensor" style="--k:1" cx="395.3" cy="163.0" r="3.6"/><circle class="sensor" style="--k:2" cx="331.2" cy="236.0" r="3.6"/><circle class="sensor" style="--k:3" cx="211.7" cy="193.0" r="3.6"/><circle class="sensor" style="--k:4" cx="300.0" cy="182.0" r="3.6"/><g class="scan"><line class="scan-line" x1="300.0" y1="62.0" x2="109.5" y2="172.0"/></g></g></svg></div>
                         </figure>
-                        <p>The rules are deliberately plain. The fund is long-only and never uses leverage. No single position may exceed 25% of the fund, and exposure to the AI build-out is capped at 60%. New positions start at half size and are added to only when the business data confirms the thesis.</p>
+                        <p>The rules are short. The fund is long-only and never borrows. No position may exceed 25% of the fund, and exposure to the AI build-out is capped at 60%. New positions start at half size and grow only when the operating data agrees with us.<span class="sidenote" role="note">Ten positions protect us from a single-company accident. They do not protect us from the AI cycle itself. Section V is about that.</span></p>
                     </section>
 
                     <section id="positions">
-                        <h2>The positions</h2>
-                        <p>Each holding has a written thesis and a written reason to sell, published on the <a href="portfolio.html">portfolio page</a>. In one line each:</p>
+                        <h2><span class="sec-num">III.</span> The positions</h2>
+                        <p>Each holding has a written thesis, the metrics we watch and the conditions under which we would sell, all on the <a href="portfolio.html">portfolio page</a>. In one line each:</p>
                         <figure class="letter-exhibit">
                             <figcaption><b>Exhibit 2</b> Holdings at inception</figcaption>
                             <div class="ex-table-wrap">
@@ -123,10 +172,10 @@
                     </section>
 
                     <section id="backtest">
-                        <h2>A back-test, and why it flatters us</h2>
-                        <p>Had today's ten holdings been held in equal weights since January 2025, they would have returned +148.8%, against +28.6% for the S&amp;P 500. That breaks down as +58.1% against +17.7% in 2025, and +57.3% against +9.2% so far in 2026.</p>
+                        <h2><span class="sec-num">IV.</span> A back-test we do not trust</h2>
+                        <p>Had today&rsquo;s ten holdings been held in equal weights since January 2025, they would have returned +148.8%, against +28.6% for the S&amp;P 500.</p>
                         <figure class="letter-exhibit">
-                            <figcaption><b>Exhibit 3</b> Today's holdings, back-tested, against the S&amp;P 500</figcaption>
+                            <figcaption><b>Exhibit 3</b> Today&rsquo;s holdings, back-tested, against the S&amp;P 500</figcaption>
                             <div class="ex-legend"><span class="ex-key ex-key-fund">Vanstadt holdings +148.8%</span><span class="ex-key ex-key-spx">S&amp;P 500 +28.6%</span></div>
                             <svg class="ex-chart" viewBox="0 0 760 300" role="img" aria-label="Back-tested growth of today's holdings against the S&amp;P 500 since January 2025">
   <defs><linearGradient id="exFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2D5BFF" stop-opacity=".3"/><stop offset="1" stop-color="#2D5BFF" stop-opacity="0"/></linearGradient></defs>
@@ -143,33 +192,36 @@
 </svg>
                             <p class="ex-note">Hypothetical. Equal weights, rebalanced monthly, month-end prices adjusted for dividends and splits. SpaceX, SK hynix and Anthropic are included from their first full month of trading in the US.</p>
                         </figure>
-                        <p>We show this for context, not credit. These positions were chosen with the benefit of hindsight, which is exactly what a back-test cannot correct for. The same chart also shows the cost of the strategy: the path was far rougher than the index, with a peak-to-trough fall of about 20% on monthly closes in early 2025 and a sharp drop in the summer of 2026.</p>
-                        <p>The fund's real record starts with this letter. From here on, results will be reported from inception, against the S&amp;P 500.</p>
+                        <p>We show it for context, not credit. Any portfolio picked today and run backwards will look clever, because we already know which companies worked. That is the one bias a back-test cannot remove.</p>
+                        <p>Read the chart for the ride, not the return. The path was far rougher than the index: down about 20% on monthly closes in early 2025, and a sharp fall in the summer of 2026. A strategy that wins big also loses fast, and anyone who could not sit through those months would never have collected the gains.</p>
+                        <p>The real record starts with this letter.</p>
                     </section>
 
-                    <section id="wrong">
-                        <h2>How we could be wrong</h2>
+                    <section id="lose">
+                        <h2><span class="sec-num">V.</span> How we lose money</h2>
+                        <p>It is December 2027 and the fund is down by half. Working backwards, these are the most likely reasons.</p>
                         <div class="letter-risks">
                             <div>
                                 <h3>Spending pauses</h3>
-                                <p>If AI capital spending slows, even for a few quarters, seven of our ten positions would fall together. Correlation is the main risk in this portfolio, and the diversifiers only soften it.</p>
+                                <p>AI capital spending slows for a few quarters. Seven of our ten positions fall together. Correlation is the main risk in this book, and the diversifiers only soften it.</p>
                             </div>
                             <div>
-                                <h3>Right on the technology, wrong on the price</h3>
-                                <p>Several holdings already price in strong growth. Being right about AI does not help if we paid for more than arrives.</p>
+                                <h3>Right on AI, wrong on price</h3>
+                                <p>The technology arrives as expected, but the prices we paid already assumed more. Being right does not help if the market was more right first.</p>
                             </div>
                             <div>
                                 <h3>Short histories</h3>
-                                <p>Three holdings listed in the US only this year. Their trading histories are short, and their prices can move further and faster than the businesses underneath them.</p>
+                                <p>Three holdings listed in the US this year. Their prices can travel further and faster than the businesses underneath them, in both directions.</p>
                             </div>
                         </div>
-                        <p>Our answer to all three is the same: sizing, no leverage and written sell criteria. The aim is to be able to stay invested through a severe fall, and to sell because the business changed, not because the price did.</p>
+                        <p>Our answer to all three is the same: size positions so a severe fall cannot force us out, never borrow, and sell when the business changes rather than when the price does. We cannot predict the next drawdown. We can make sure we are still here after it.</p>
                     </section>
 
-                    <section id="next">
-                        <h2>What comes next</h2>
-                        <p>Letters will follow each quarter. Each will report performance from inception against the S&amp;P 500, every change to the portfolio and the reason for it, one thesis in depth, and at least one mistake.</p>
-                        <p>Questions and challenges are welcome at <a href="mailto:vanstadtcapital@gmail.com">vanstadtcapital@gmail.com</a>. The best ones will be answered in the next letter.</p>
+                    <section id="score">
+                        <h2><span class="sec-num">VI.</span> Keeping score</h2>
+                        <p>Letters will follow each quarter. Every one will contain our results from inception against the S&amp;P 500, every change to the book and the reason for it, one thesis in depth, and at least one mistake. If a quarter goes badly, that will be the first thing you read, not the last.</p>
+                        <p>Disagreement is welcome at <a href="mailto:vanstadtcapital@gmail.com">vanstadtcapital@gmail.com</a>. The best challenges will be answered in the next letter.</p>
+                        <p>Thank you for reading.</p>
                         <div class="letter-sign">
                             <img src="images/logo-white.png" alt="Vanstadt" width="843" height="159">
                             <span>Vanstadt Capital, December 2026</span>
@@ -187,7 +239,7 @@
             <div class="footer-top">
                 <div>
                     <a href="index.html" class="wordmark"><img src="images/logo-white.png" alt="Vanstadt Capital" width="843" height="159"></a>
-                    <p class="footer-tagline">A proprietary, long-only fund investing in the companies the AI build-out depends on.</p>
+                    <p class="footer-tagline">A proprietary, long-only fund investing in what the AI build-out cannot run without.</p>
                 </div>
                 <div class="footer-col">
                     <h3>Fund</h3>
