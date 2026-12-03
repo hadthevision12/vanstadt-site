@@ -3230,3 +3230,104 @@ a.letter-row .letter-status {
         font-size: 16px;
     }
 }
+
+/* ---------- PDF download ---------- */
+.dl-icon {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex: none;
+}
+
+.letter-actions {
+    margin-top: 32px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.letter-actions .pill {
+    gap: 10px;
+}
+
+.letter-meta {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.toc-pdf {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 28px;
+    padding: 9px 14px;
+    border: 1px solid var(--line-dark);
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--white);
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.toc-pdf:hover {
+    background: var(--klein);
+    border-color: var(--klein);
+}
+
+.letter-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    border-bottom: 1px solid var(--line-light);
+}
+
+.letter-item:first-child {
+    border-top: 1px solid var(--black);
+}
+
+.letter-item .letter-row {
+    flex: 1;
+    border: 0;
+}
+
+.letter-item .letter-row:first-child {
+    border-top: 0;
+}
+
+.letter-pdf {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border: 1px solid #D0D0D0;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    color: #333;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.letter-pdf:hover {
+    border-color: var(--klein);
+    color: var(--klein);
+}
+
+@media (max-width: 720px) {
+    .letter-item {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0;
+        padding-bottom: 20px;
+    }
+
+    .letter-item .letter-row {
+        width: 100%;
+    }
+}
