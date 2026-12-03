@@ -94,6 +94,21 @@ button {
     color: var(--white);
 }
 
+.wordmark {
+    display: inline-flex;
+    align-items: center;
+}
+
+.wordmark img {
+    display: block;
+    height: 20px;
+    width: auto;
+}
+
+.footer .wordmark img {
+    height: 26px;
+}
+
 .wordmark span {
     color: var(--gray);
     font-weight: 500;
@@ -208,9 +223,16 @@ button {
     height: 100%;
     object-fit: cover;
     z-index: -3;
+    transform: scale(1.32); /* crops the letterbox bars baked into the video */
+    opacity: 0;
+    transition: opacity 1.2s ease;
 }
 
-/* Klein blue tint over the video, fading to black at the ticker */
+.hero-video.ready {
+    opacity: 1;
+}
+
+/* Klein blue tint over the video, fading to black at the bottom */
 .hero::before {
     content: '';
     position: absolute;
@@ -267,52 +289,6 @@ button {
     to {
         opacity: 1;
         transform: none;
-    }
-}
-
-/* Ticker strip */
-.ticker {
-    border-top: 1px solid var(--line-dark);
-    background: var(--black);
-    overflow: hidden;
-    white-space: nowrap;
-}
-
-.ticker-track {
-    display: inline-flex;
-    animation: scroll 48s linear infinite;
-}
-
-.ticker:hover .ticker-track {
-    animation-play-state: paused;
-}
-
-.ticker-item {
-    display: inline-flex;
-    align-items: baseline;
-    gap: 10px;
-    padding: 18px 36px;
-    border-right: 1px solid var(--line-dark);
-    font-size: 15px;
-    text-decoration: none;
-}
-
-.ticker-item b {
-    font-weight: 700;
-    color: var(--klein-soft);
-    letter-spacing: 0.01em;
-}
-
-.ticker-item span {
-    color: var(--gray);
-}
-
-@keyframes scroll {
-    from {
-        transform: translateX(0);
-    }
-    to {
-        transform: translateX(-50%);
     }
 }
 
@@ -962,10 +938,6 @@ button {
     .hero-title,
     .hero-sub,
     .hero-actions {
-        animation: none;
-    }
-
-    .ticker-track {
         animation: none;
     }
 

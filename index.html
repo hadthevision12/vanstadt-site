@@ -15,7 +15,7 @@
 <body>
     <header class="nav">
         <div class="wrap">
-            <a href="index.html" class="wordmark">Vanstadt <span>Capital</span></a>
+            <a href="index.html" class="wordmark"><img src="images/logo-white.png" alt="Vanstadt Capital" width="843" height="159"></a>
             <nav class="nav-links" aria-label="Main">
                 <a href="investment-approach.html">Approach</a>
                 <a href="portfolio.html" class="keep">Portfolio</a>
@@ -27,8 +27,8 @@
 
     <main>
         <section class="hero">
-            <video class="hero-video" autoplay muted playsinline loop preload="metadata">
-                <source src="hero-background.mp4" type="video/mp4">
+            <video class="hero-video" muted playsinline preload="auto">
+                <source src="hero-background.mp4#t=100" type="video/mp4">
             </video>
             <div class="wrap hero-body">
                 <h1 class="hero-title">Capital for the age of intelligence.</h1>
@@ -36,30 +36,6 @@
                 <div class="hero-actions">
                     <a class="pill pill-light" href="portfolio.html">See the portfolio</a>
                     <a class="pill pill-ghost" href="investment-approach.html">Our approach</a>
-                </div>
-            </div>
-            <div class="ticker" aria-label="Current positions">
-                <div class="ticker-track">
-                    <a class="ticker-item" href="portfolio.html"><b>ANT</b><span>Anthropic</span></a>
-                    <a class="ticker-item" href="portfolio.html"><b>WULF</b><span>TeraWulf</span></a>
-                    <a class="ticker-item" href="portfolio.html"><b>SPCX</b><span>SpaceX</span></a>
-                    <a class="ticker-item" href="portfolio.html"><b>GOOG</b><span>Alphabet</span></a>
-                    <a class="ticker-item" href="portfolio.html"><b>SKHY</b><span>SK hynix</span></a>
-                    <a class="ticker-item" href="portfolio.html"><b>AMD</b><span>Advanced Micro Devices</span></a>
-                    <a class="ticker-item" href="portfolio.html"><b>PANW</b><span>Palo Alto Networks</span></a>
-                    <a class="ticker-item" href="portfolio.html"><b>NBIX</b><span>Neurocrine Biosciences</span></a>
-                    <a class="ticker-item" href="portfolio.html"><b>C</b><span>Citigroup</span></a>
-                    <a class="ticker-item" href="portfolio.html"><b>MTRN</b><span>Materion</span></a>
-                    <a class="ticker-item" aria-hidden="true" tabindex="-1" href="portfolio.html"><b>ANT</b><span>Anthropic</span></a>
-                    <a class="ticker-item" aria-hidden="true" tabindex="-1" href="portfolio.html"><b>WULF</b><span>TeraWulf</span></a>
-                    <a class="ticker-item" aria-hidden="true" tabindex="-1" href="portfolio.html"><b>SPCX</b><span>SpaceX</span></a>
-                    <a class="ticker-item" aria-hidden="true" tabindex="-1" href="portfolio.html"><b>GOOG</b><span>Alphabet</span></a>
-                    <a class="ticker-item" aria-hidden="true" tabindex="-1" href="portfolio.html"><b>SKHY</b><span>SK hynix</span></a>
-                    <a class="ticker-item" aria-hidden="true" tabindex="-1" href="portfolio.html"><b>AMD</b><span>Advanced Micro Devices</span></a>
-                    <a class="ticker-item" aria-hidden="true" tabindex="-1" href="portfolio.html"><b>PANW</b><span>Palo Alto Networks</span></a>
-                    <a class="ticker-item" aria-hidden="true" tabindex="-1" href="portfolio.html"><b>NBIX</b><span>Neurocrine Biosciences</span></a>
-                    <a class="ticker-item" aria-hidden="true" tabindex="-1" href="portfolio.html"><b>C</b><span>Citigroup</span></a>
-                    <a class="ticker-item" aria-hidden="true" tabindex="-1" href="portfolio.html"><b>MTRN</b><span>Materion</span></a>
                 </div>
             </div>
         </section>
@@ -239,7 +215,7 @@
         <div class="wrap">
             <div class="footer-top">
                 <div>
-                    <a href="index.html" class="wordmark">Vanstadt <span>Capital</span></a>
+                    <a href="index.html" class="wordmark"><img src="images/logo-white.png" alt="Vanstadt Capital" width="843" height="159"></a>
                     <p class="footer-tagline">A proprietary, long-only fund investing in the companies the AI build-out depends on.</p>
                 </div>
                 <div class="footer-col">
@@ -265,21 +241,26 @@
         </div>
     </footer>
     <script>
-        // Plays the 1:40 to 2:30 segment of the hero video on a loop
+        // Plays the 1:40 to 2:30 segment of the hero video on a loop, as on the original site.
+        // The video stays hidden until it has jumped to 1:40, so it never flashes from 0:00.
         const START = 100;
         const END = 150;
         const video = document.querySelector('.hero-video');
         if (video) {
-            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                video.removeAttribute('autoplay');
-                video.pause();
-            }
-            video.addEventListener('loadedmetadata', () => {
-                video.currentTime = START;
-                video.addEventListener('timeupdate', () => {
-                    if (video.currentTime >= END) video.currentTime = START;
-                });
+            const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            const begin = () => {
+                if (video.currentTime < START - 0.5 || video.currentTime > END) video.currentTime = START;
+            };
+            video.addEventListener('seeked', () => {
+                if (video.currentTime >= START - 0.5) {
+                    video.classList.add('ready');
+                    if (!reduce) video.play().catch(() => {});
+                }
+            }, { once: false });
+            video.addEventListener('timeupdate', () => {
+                if (video.currentTime >= END) video.currentTime = START;
             });
+            if (video.readyState >= 1) begin(); else video.addEventListener('loadedmetadata', begin, { once: true });
         }
     </script>
     <script>
