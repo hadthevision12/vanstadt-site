@@ -3331,3 +3331,36 @@ a.letter-row .letter-status {
         width: 100%;
     }
 }
+
+/* Closing band: latest letter */
+.band-kicker {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.band-kicker span {
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.7);
+    margin-left: 10px;
+}
+
+.band-photo .band-letter .statement {
+    margin-top: 14px;
+    font-size: clamp(56px, 9vw, 132px);
+    letter-spacing: -0.05em;
+    line-height: 0.92;
+}
+
+.band-dek {
+    margin-top: 20px;
+    max-width: 30em;
+    font-size: clamp(17px, 1.5vw, 20px);
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.band-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
