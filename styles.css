@@ -2637,16 +2637,17 @@ a.letter-row .letter-status {
     padding-top: 28px;
     border-top: 1px solid var(--line-dark);
     display: flex;
-    align-items: center;
-    gap: 20px;
-    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
     font-size: 14px;
     color: var(--gray);
 }
 
-.letter-sign img {
-    height: 24px;
+.letter-sign img.sig {
+    height: 76px;
     width: auto;
+    margin-left: -8px;
 }
 
 .letter-body .letter-disclaimer {
@@ -3363,4 +3364,34 @@ a.letter-row .letter-status {
     display: flex;
     gap: 12px;
     flex-wrap: wrap;
+}
+
+/* Principal's signature under the fund statement */
+.sign-block {
+    margin-top: 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+}
+
+.sign-block img {
+    height: 64px;
+    width: auto;
+    margin-left: -6px;
+}
+
+.sign-block span {
+    font-size: 13px;
+    color: #6A6A6A;
+}
+
+@media (max-width: 600px) {
+    .letter-sign img.sig {
+        height: 60px;
+    }
+
+    .sign-block img {
+        height: 52px;
+    }
 }
