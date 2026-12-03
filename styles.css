@@ -1137,15 +1137,25 @@ button {
 }
 
 .feature-art {
-    height: 220px;
+    aspect-ratio: 4 / 3;
     border-radius: 16px;
-    background:
-        radial-gradient(70% 90% at 50% 115%, rgba(0, 47, 167, 0.85) 0%, rgba(0, 47, 167, 0.25) 45%, rgba(0, 47, 167, 0) 70%),
-        #070707;
-    border: 1px solid #1C1C1C;
-    display: grid;
-    place-items: center;
+    background: #000;
+    border: 1px solid #1A1A1A;
+    overflow: hidden;
     margin-bottom: 28px;
+}
+
+.feature-art img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.04);
+    transition: transform 1.2s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.feature:hover .feature-art img {
+    transform: scale(1.1);
 }
 
 .feat-svg {
@@ -1334,9 +1344,7 @@ button {
         grid-template-columns: 1fr;
     }
 
-    .feature-art {
-        height: 200px;
-    }
+
 }
 
 @media (max-width: 960px) {
@@ -1395,4 +1403,287 @@ body::after {
     z-index: 200;
     opacity: 0.06;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---------- The engine: blueprint exploded stack ---------- */
+.engine {
+    padding: clamp(90px, 12vw, 160px) 0 clamp(60px, 8vw, 120px);
+}
+
+.engine-head {
+    max-width: 40em;
+    margin-bottom: clamp(40px, 6vw, 80px);
+}
+
+.engine-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+    gap: clamp(32px, 6vw, 96px);
+    align-items: start;
+}
+
+.engine-visual {
+    position: sticky;
+    top: calc(var(--nav-h) + 24px);
+    height: calc(100vh - var(--nav-h) - 48px);
+    height: calc(100svh - var(--nav-h) - 48px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.engine-svg {
+    display: block;
+    height: 100%;
+    width: auto;
+    max-width: 100%;
+    overflow: visible;
+}
+
+.engine-steps {
+    padding: 8vh 0 18vh;
+}
+
+.engine-step {
+    min-height: 62vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    opacity: 0.35;
+    transition: opacity 0.6s ease;
+}
+
+.engine-step.is-active {
+    opacity: 1;
+}
+
+.engine-num {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--gray);
+    margin-bottom: 10px;
+    transition: color 0.6s ease;
+}
+
+.engine-step.is-active .engine-num {
+    color: var(--klein-soft);
+}
+
+.engine-step h3 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(26px, 2.4vw, 34px);
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+}
+
+.engine-step p {
+    margin-top: 14px;
+    font-size: 17px;
+    line-height: 1.65;
+    color: var(--gray);
+    max-width: 26em;
+}
+
+/* Blueprint linework */
+.bp-layer {
+    transition: opacity 0.7s ease;
+}
+
+.engine.has-active .bp-layer {
+    opacity: 0.6;
+}
+
+.engine.has-active .bp-layer.is-active {
+    opacity: 1;
+}
+
+.plate-top {
+    fill: #000;
+    stroke: rgba(255, 255, 255, 0.55);
+    stroke-width: 1;
+    transition: fill 0.7s ease, stroke 0.7s ease;
+}
+
+.plate-side {
+    fill: #000;
+    stroke: rgba(255, 255, 255, 0.35);
+    stroke-width: 1;
+}
+
+.bp-layer.is-active .plate-top {
+    fill: rgba(0, 47, 167, 0.16);
+    stroke: rgba(214, 224, 255, 0.95);
+}
+
+.grid {
+    fill: none;
+    stroke: rgba(255, 255, 255, 0.13);
+    stroke-width: 0.75;
+    stroke-dasharray: 2 4;
+}
+
+.ext {
+    fill: none;
+    stroke: rgba(255, 255, 255, 0.07);
+    stroke-width: 0.75;
+}
+
+.hole {
+    fill: none;
+    stroke: rgba(255, 255, 255, 0.45);
+    stroke-width: 0.9;
+}
+
+.line {
+    fill: none;
+    stroke: rgba(255, 255, 255, 0.6);
+    stroke-width: 1;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.line.faint {
+    stroke: rgba(255, 255, 255, 0.28);
+}
+
+.accent {
+    fill: none;
+    stroke: rgba(255, 255, 255, 0.8);
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    transition: stroke 0.7s ease;
+}
+
+.bp-layer.is-active .accent {
+    stroke: var(--klein-soft);
+}
+
+.prism-side {
+    fill: #000;
+    stroke: rgba(255, 255, 255, 0.45);
+    stroke-width: 0.9;
+    stroke-linejoin: round;
+}
+
+.prism-top {
+    fill: #000;
+    stroke: rgba(255, 255, 255, 0.7);
+    stroke-width: 0.9;
+    stroke-linejoin: round;
+    transition: fill 0.5s ease;
+}
+
+.via,
+.sensor {
+    fill: rgba(255, 255, 255, 0.85);
+}
+
+.die {
+    fill: rgba(0, 47, 167, 0.25);
+}
+
+/* Signals: hidden until the plate is active */
+.flow {
+    fill: none;
+    stroke: var(--klein-soft);
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-dasharray: 10 90;
+    stroke-dashoffset: 100;
+    opacity: 0;
+    filter: drop-shadow(0 0 3px #2D5BFF);
+}
+
+.scan {
+    opacity: 0;
+}
+
+.scan-line {
+    stroke: var(--klein-soft);
+    stroke-width: 1.5;
+    filter: drop-shadow(0 0 4px #2D5BFF);
+}
+
+.bp-layer.is-active .flow {
+    opacity: 1;
+    animation: signal 2.4s calc(var(--k) * -0.35s) linear infinite;
+}
+
+.bp-layer.is-active .scan {
+    opacity: 1;
+    animation: scan 3.6s ease-in-out infinite alternate;
+}
+
+.bp-layer.is-active .sensor {
+    animation: blink 2.4s calc(var(--k) * 0.4s) ease-in-out infinite;
+}
+
+.bp-layer.is-active .node-top,
+.bp-layer.is-active .rack-top {
+    animation: light 2.8s calc(var(--k) * 0.22s) ease-in-out infinite;
+}
+
+.bp-layer.is-active .chip-top {
+    fill: rgba(0, 47, 167, 0.35);
+}
+
+@keyframes signal {
+    from { stroke-dashoffset: 100; }
+    to { stroke-dashoffset: 0; }
+}
+
+/* The beam crosses the guarded area: 220 plate units along the plate's x axis */
+@keyframes scan {
+    from { transform: translate(0, 0); }
+    to { transform: translate(190.5px, 110px); }
+}
+
+@keyframes blink {
+    0%, 100% { fill: rgba(255, 255, 255, 0.85); }
+    50% { fill: #8EA6FF; filter: drop-shadow(0 0 4px #2D5BFF); }
+}
+
+@keyframes light {
+    0%, 100% { fill: #000; }
+    50% { fill: rgba(45, 91, 255, 0.55); }
+}
+
+@media (max-width: 960px) {
+    .engine-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .engine-visual {
+        top: var(--nav-h);
+        height: 52vh;
+        height: 52svh;
+        background: var(--black);
+        z-index: 2;
+        padding: 12px 0;
+    }
+
+    .engine-steps {
+        padding: 4vh 0 10vh;
+    }
+
+    .engine-step {
+        min-height: 46vh;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bp-layer.is-active .flow,
+    .bp-layer.is-active .scan,
+    .bp-layer.is-active .sensor,
+    .bp-layer.is-active .node-top,
+    .bp-layer.is-active .rack-top {
+        animation: none;
+    }
+
+    .bp-layer.is-active .flow {
+        stroke-dasharray: none;
+        opacity: 0.8;
+    }
 }
