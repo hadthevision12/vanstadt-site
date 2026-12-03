@@ -3,116 +3,106 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Risk Framework - Vanstadt Capital</title>
-    <meta name="description" content="Vanstadt Capital's risk framework: no leverage, position limits, and exits tied to business data.">
+    <title>Risk framework | Vanstadt Capital</title>
+    <meta name="description" content="Vanstadt Capital's risk framework: no leverage, position limits and exits tied to business data.">
+    <meta name="theme-color" content="#000000">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <a href="index.html">
-                    <img src="vanstadt_transparent-removebg-preview.png" alt="Vanstadt Capital" class="logo-img">
-                </a>
-            </div>
-            <div class="nav-links">
+    <header class="nav">
+        <div class="wrap">
+            <a href="index.html" class="wordmark">Vanstadt <span>Capital</span></a>
+            <nav class="nav-links" aria-label="Main">
                 <a href="investment-approach.html">Approach</a>
-                <a href="portfolio.html" class="nav-keep">Portfolio</a>
-                <a href="risk-framework.html" class="active">Risk</a>
-                <a href="letters.html" class="nav-keep">Letters</a>
-            </div>
-        </div>
-    </nav>
-
-    <header class="page-header">
-        <div class="page-header-inner">
-            <div class="section-label-white">RISK FRAMEWORK</div>
-            <h1 class="page-title">Volatility, yes. Ruin, never.</h1>
-            <p class="page-intro">A correct long-term thesis can coexist with violent short-term losses. The framework below exists so that the fund can always stay invested through them, however wrong the timing turns out to be.</p>
+                <a href="portfolio.html" class="keep">Portfolio</a>
+                <a href="risk-framework.html" aria-current="page">Risk framework</a>
+                <a href="letters.html" class="pill">Letters</a>
+            </nav>
         </div>
     </header>
 
-    <section class="page-section">
-        <div class="page-section-inner">
-            <div class="section-label">RULES</div>
-            <h2 class="section-heading">How the book is built and protected</h2>
-            <ul class="rule-list">
-                <li>
-                    <div class="rule-name">Capital</div>
-                    <div class="rule-text">Proprietary capital only. Every position is fully paid for. No margin, no borrowed money, no leveraged ETFs.</div>
-                </li>
-                <li>
-                    <div class="rule-name">No shorting</div>
-                    <div class="rule-text">The fund is long-only. Views on businesses at risk from AI are expressed by not owning them.</div>
-                </li>
-                <li>
-                    <div class="rule-name">Position limits</div>
-                    <div class="rule-text">No single position above 25% of the fund. Exposure to the AI build-out theme is capped at 60% of the fund.</div>
-                </li>
-                <li>
-                    <div class="rule-name">Stress test</div>
-                    <div class="rule-text">The portfolio is sized so that a correlated drawdown of 60% or more in AI equities, as seen in July 2026, can be absorbed without forced selling.</div>
-                </li>
-                <li>
-                    <div class="rule-name">Entry</div>
-                    <div class="rule-text">New positions start at half size. The rest is added when operating data confirms the thesis, not when the price moves.</div>
-                </li>
-                <li>
-                    <div class="rule-name">Trimming</div>
-                    <div class="rule-text">Positions that grow beyond 1.5 times their target weight are trimmed back. Exposure is reduced when crowding or implied volatility rises sharply.</div>
-                </li>
-                <li>
-                    <div class="rule-name">Exits</div>
-                    <div class="rule-text">Every position has written exit criteria tied to business data. A position is also sold when its thesis is fully priced or its upside is capped, for example by fixed-price contracts.</div>
-                </li>
-                <li>
-                    <div class="rule-name">Cash reserve</div>
-                    <div class="rule-text">A cash reserve of 5% to 10% is held and deployed only into drawdowns in names that have already been researched.</div>
-                </li>
-                <li>
-                    <div class="rule-name">Review</div>
-                    <div class="rule-text">Positions and weights are reviewed monthly. Results are reported quarterly against the S&P 500, with a semiconductor index as a secondary benchmark.</div>
-                </li>
-            </ul>
-        </div>
-    </section>
+    <main>
+        <section class="page-head">
+            <div class="wrap">
+                <h1 class="page-title">Volatility, yes. Ruin, never.</h1>
+                <p class="page-intro">A correct long-term thesis can sit alongside violent short-term losses. These rules exist so the fund can always stay invested through them, however wrong the timing turns out to be.</p>
+            </div>
+        </section>
 
-    <!-- Footer -->
+        <section class="section section-light">
+            <div class="wrap">
+                <p class="kicker">Rules</p>
+                <ul class="rows">
+                    <li class="row">
+                        <h2 class="row-title">Capital</h2>
+                        <p class="row-text">Proprietary capital only. Every position is fully paid for. No margin, no borrowed money and no leveraged ETFs.</p>
+                    </li>
+                    <li class="row">
+                        <h2 class="row-title">No shorting</h2>
+                        <p class="row-text">The fund is long-only. Views on companies at risk from AI are expressed by not owning them.</p>
+                    </li>
+                    <li class="row">
+                        <h2 class="row-title">Position limits</h2>
+                        <p class="row-text">No single position above 25% of the fund. Exposure to the AI build-out is capped at 60% of the fund.</p>
+                    </li>
+                    <li class="row">
+                        <h2 class="row-title">Stress test</h2>
+                        <p class="row-text">The portfolio is sized so that a correlated drop of 60% or more in AI stocks, like the one in July 2026, can be absorbed without forced selling.</p>
+                    </li>
+                    <li class="row">
+                        <h2 class="row-title">Entry</h2>
+                        <p class="row-text">New positions start at half size. The rest is added when operating data confirms the thesis, not when the price moves.</p>
+                    </li>
+                    <li class="row">
+                        <h2 class="row-title">Trimming</h2>
+                        <p class="row-text">Positions that grow beyond 1.5 times their target weight are trimmed back. Exposure is reduced when crowding or implied volatility rises sharply.</p>
+                    </li>
+                    <li class="row">
+                        <h2 class="row-title">Exits</h2>
+                        <p class="row-text">Every position has written exit criteria tied to business data. A position is also sold when its thesis is fully priced or its upside is capped, for example by fixed-price contracts.</p>
+                    </li>
+                    <li class="row">
+                        <h2 class="row-title">Cash reserve</h2>
+                        <p class="row-text">A cash reserve of 5% to 10% is held and used only to buy into drawdowns in companies that have already been researched.</p>
+                    </li>
+                    <li class="row">
+                        <h2 class="row-title">Review</h2>
+                        <p class="row-text">Positions and weights are reviewed monthly. Results are reported quarterly against the S&amp;P 500, with a semiconductor index as a second benchmark.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
     <footer class="footer">
-        <div class="footer-main">
-            <div class="footer-container">
-                <div class="footer-column">
-                    <div class="footer-label">EXPLORE</div>
-                    <ul class="footer-links">
-                        <li><a href="index.html">Home</a></li>
+        <div class="wrap">
+            <div class="footer-top">
+                <div>
+                    <a href="index.html" class="wordmark">Vanstadt <span>Capital</span></a>
+                    <p class="footer-tagline">A proprietary, long-only fund investing in the companies the AI build-out depends on.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Fund</h3>
+                    <ul>
                         <li><a href="investment-approach.html">Approach</a></li>
                         <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="risk-framework.html">Risk framework</a></li>
                     </ul>
                 </div>
-                <div class="footer-column">
-                    <div class="footer-label">RESOURCES</div>
-                    <ul class="footer-links">
-                        <li><a href="risk-framework.html">Risk Framework</a></li>
+                <div class="footer-col">
+                    <h3>Research</h3>
+                    <ul>
                         <li><a href="letters.html">Letters</a></li>
+                        <li><a href="https://www.linkedin.com/company/vanstadt/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
                     </ul>
-                </div>
-                <div class="footer-column footer-column-right">
-                    <img src="vanstadt.png" alt="Vanstadt Capital" class="footer-logo">
-                    <a href="https://www.linkedin.com/company/vanstadt/" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="LinkedIn">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="geometricPrecision">
-                            <path d="M20.447 20.452H16.893V14.883C16.893 13.555 16.866 11.846 15.041 11.846C13.188 11.846 12.905 13.291 12.905 14.785V20.452H9.351V9H12.765V10.561H12.811C13.288 8.618 14.988 7.592 17.131 7.592C21.503 7.592 22.447 10.237 22.447 14.169V20.452H20.447ZM5.337 7.433C4.193 7.433 3.274 6.507 3.274 5.367C3.274 4.228 4.194 3.305 5.337 3.305C6.477 3.305 7.394 4.228 7.394 5.367C7.394 6.507 6.476 7.433 5.337 7.433ZM7.119 20.452H3.555V9H7.119V20.452ZM23.667 0H0.331C0.148 0 0 0.147 0 0.331V23.669C0 23.852 0.148 24 0.331 24H23.666C23.85 24 24 23.852 24 23.669V0.331C24 0.147 23.85 0 23.667 0Z" fill="currentColor" stroke="none"/>
-                        </svg>
-                    </a>
                 </div>
             </div>
-        </div>
-        <div class="footer-bottom">
-            <div class="footer-bottom-container">
-                <div class="footer-legal">
-                    <span>&copy; 2026 Vanstadt Capital. All rights reserved.</span>
-                </div>
-                <p class="footer-disclaimer">Vanstadt Capital is a proprietary investment vehicle that invests only the principal's own capital. It does not accept outside investors or capital, is not a registered investment adviser, and does not provide investment advice. Nothing on this site is a recommendation or an offer to buy or sell any security. Views are the principal's own and may change without notice. The fund may hold, add to, trim or exit any position discussed at any time.</p>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Vanstadt Capital</span>
+                <p>Vanstadt Capital is a proprietary investment vehicle that invests only its principal's own capital. It does not accept outside investors or capital, is not a registered investment adviser and does not provide investment advice. Nothing on this site is a recommendation or an offer to buy or sell any security. Views may change without notice, and the fund may hold, add to, trim or exit any position discussed at any time.</p>
             </div>
         </div>
     </footer>

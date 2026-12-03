@@ -4,197 +4,167 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vanstadt Capital</title>
-    <meta name="description" content="Vanstadt Capital is a proprietary, long-only equity fund focused on the bottlenecks of the AI build-out.">
+    <meta name="description" content="Vanstadt Capital is a concentrated, long-only fund investing in the companies the AI build-out depends on.">
+    <meta name="theme-color" content="#000000">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <a href="index.html">
-                    <img src="vanstadt_transparent-removebg-preview.png" alt="Vanstadt Capital" class="logo-img">
-                </a>
-            </div>
-            <div class="nav-links">
+    <header class="nav">
+        <div class="wrap">
+            <a href="index.html" class="wordmark">Vanstadt <span>Capital</span></a>
+            <nav class="nav-links" aria-label="Main">
                 <a href="investment-approach.html">Approach</a>
-                <a href="portfolio.html" class="nav-keep">Portfolio</a>
-                <a href="risk-framework.html">Risk</a>
-                <a href="letters.html" class="nav-keep">Letters</a>
-            </div>
+                <a href="portfolio.html" class="keep">Portfolio</a>
+                <a href="risk-framework.html">Risk framework</a>
+                <a href="letters.html" class="pill">Letters</a>
+            </nav>
         </div>
-    </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <video class="hero-video" autoplay muted playsinline>
-            <source src="hero-background.mp4" type="video/mp4">
-        </video>
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <h1 class="hero-text">
-                <span class="hero-line">Find the Bottleneck.</span>
-                <span class="hero-line">Own the Cash.</span>
-            </h1>
-        </div>
-    </section>
-
-    <!-- Who We Are -->
-    <section class="who-we-are">
-        <div class="who-we-are-container">
-            <div class="who-we-are-left">
-                <div class="section-label">WHO WE ARE</div>
-                <p class="who-we-are-text">
-                    Vanstadt Capital is a proprietary, long-only equity fund investing its principal's own capital. It concentrates on the bottlenecks of the AI build-out, including compute, memory, power and security, and on companies that can return their value in cash before technology redraws the competitive map.
-                </p>
-                <a class="outline-button" href="investment-approach.html">OUR APPROACH</a>
-            </div>
-            <div class="who-we-are-right">
-                <div class="kpi-grid">
-                    <div class="kpi-item">
-                        <div class="kpi-number">Long-Only</div>
-                        <div class="kpi-label">Public Equities</div>
-                    </div>
-                    <div class="kpi-item">
-                        <div class="kpi-number">Concentrated</div>
-                        <div class="kpi-label">High-Conviction Book</div>
-                    </div>
-                    <div class="kpi-item">
-                        <div class="kpi-number">AI Build-Out</div>
-                        <div class="kpi-label">Core Theme</div>
-                    </div>
-                    <div class="kpi-item">
-                        <div class="kpi-number">Zero</div>
-                        <div class="kpi-label">Leverage</div>
-                    </div>
+    <main>
+        <section class="hero">
+            <video class="hero-video" autoplay muted playsinline loop preload="metadata">
+                <source src="hero-background.mp4" type="video/mp4">
+            </video>
+            <div class="wrap hero-body">
+                <h1 class="hero-title">Capital for the age of intelligence.</h1>
+                <p class="hero-sub">Vanstadt is a concentrated, long-only fund that invests in the companies the AI build-out cannot run without.</p>
+                <div class="hero-actions">
+                    <a class="pill" href="portfolio.html">See the portfolio</a>
+                    <a class="pill pill-ghost" href="investment-approach.html">Our approach</a>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- Research -->
-    <section class="thought-leadership">
-        <div class="thought-leadership-container">
-            <div class="thought-leadership-left">
-                <div class="tile-grid">
-                    <a class="tile tile-1" href="investment-approach.html">
-                        <div class="tile-overlay">
-                            <span class="tile-text">Approach</span>
-                            <svg class="tile-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M6 12L10 8L6 4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                    </a>
-                    <a class="tile tile-2" href="portfolio.html">
-                        <div class="tile-overlay">
-                            <span class="tile-text">Portfolio</span>
-                            <svg class="tile-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M6 12L10 8L6 4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                    </a>
-                    <a class="tile tile-3" href="risk-framework.html">
-                        <div class="tile-overlay">
-                            <span class="tile-text">Risk Framework</span>
-                            <svg class="tile-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M6 12L10 8L6 4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                    </a>
-                    <a class="tile tile-4" href="letters.html">
-                        <div class="tile-overlay">
-                            <span class="tile-text">Letters</span>
-                            <svg class="tile-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M6 12L10 8L6 4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                    </a>
+            <div class="ticker" aria-label="Current positions">
+                <div class="ticker-track">
+                    <a class="ticker-item" href="portfolio.html"><b>ANT</b><span>Anthropic</span></a>
+                    <a class="ticker-item" href="portfolio.html"><b>WULF</b><span>TeraWulf</span></a>
+                    <a class="ticker-item" href="portfolio.html"><b>SPCX</b><span>SpaceX</span></a>
+                    <a class="ticker-item" href="portfolio.html"><b>GOOG</b><span>Alphabet</span></a>
+                    <a class="ticker-item" href="portfolio.html"><b>SKHY</b><span>SK hynix</span></a>
+                    <a class="ticker-item" href="portfolio.html"><b>AMD</b><span>Advanced Micro Devices</span></a>
+                    <a class="ticker-item" href="portfolio.html"><b>PANW</b><span>Palo Alto Networks</span></a>
+                    <a class="ticker-item" href="portfolio.html"><b>NBIX</b><span>Neurocrine Biosciences</span></a>
+                    <a class="ticker-item" href="portfolio.html"><b>C</b><span>Citigroup</span></a>
+                    <a class="ticker-item" href="portfolio.html"><b>MTRN</b><span>Materion</span></a>
+                    <a class="ticker-item" aria-hidden="true" tabindex="-1" href="portfolio.html"><b>ANT</b><span>Anthropic</span></a>
+                    <a class="ticker-item" aria-hidden="true" tabindex="-1" href="portfolio.html"><b>WULF</b><span>TeraWulf</span></a>
+                    <a class="ticker-item" aria-hidden="true" tabindex="-1" href="portfolio.html"><b>SPCX</b><span>SpaceX</span></a>
+                    <a class="ticker-item" aria-hidden="true" tabindex="-1" href="portfolio.html"><b>GOOG</b><span>Alphabet</span></a>
+                    <a class="ticker-item" aria-hidden="true" tabindex="-1" href="portfolio.html"><b>SKHY</b><span>SK hynix</span></a>
+                    <a class="ticker-item" aria-hidden="true" tabindex="-1" href="portfolio.html"><b>AMD</b><span>Advanced Micro Devices</span></a>
+                    <a class="ticker-item" aria-hidden="true" tabindex="-1" href="portfolio.html"><b>PANW</b><span>Palo Alto Networks</span></a>
+                    <a class="ticker-item" aria-hidden="true" tabindex="-1" href="portfolio.html"><b>NBIX</b><span>Neurocrine Biosciences</span></a>
+                    <a class="ticker-item" aria-hidden="true" tabindex="-1" href="portfolio.html"><b>C</b><span>Citigroup</span></a>
+                    <a class="ticker-item" aria-hidden="true" tabindex="-1" href="portfolio.html"><b>MTRN</b><span>Materion</span></a>
                 </div>
             </div>
-            <div class="thought-leadership-right">
-                <div class="section-label">RESEARCH</div>
-                <h2 class="thought-leadership-heading">Underwriting the AI build-out, one constraint at a time</h2>
-                <p class="thought-leadership-text">
-                    The work starts with the technology: where AI capability is heading, what that demands from the physical stack, and which inputs will run short first. From there, bottom-up company research tests whether the market has priced that scarcity. Positions are taken where the price implies a downturn the evidence does not support, and sized so that being wrong is survivable.
-                </p>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Values + Mandate -->
-    <section class="values-founding">
-        <div class="values-founding-container">
-            <div class="values-founding-left">
-                <div class="section-label">PRINCIPLES</div>
-                <ul class="values-list">
-                    <li>Discipline</li>
-                    <li>Rigor</li>
-                    <li>Conviction</li>
-                    <li>Patience</li>
-                    <li>Resilience</li>
-                    <li>Intellectual Honesty</li>
+        <section class="section section-light">
+            <div class="wrap split">
+                <div>
+                    <p class="kicker">Who we are</p>
+                    <h2 class="statement">A focused fund for a decade defined by AI.</h2>
+                    <p class="lede">Vanstadt invests its principal's own capital in a small number of public companies that control what AI progress demands, from memory and compute to power and security. Positions are disclosed, theses are written down in advance, and results are measured against the S&amp;P 500.</p>
+                </div>
+                <dl class="facts">
+                    <div>
+                        <dt>Long-only</dt>
+                        <dd>Public equities. Views on companies at risk from AI are expressed by not owning them.</dd>
+                    </div>
+                    <div>
+                        <dt>Concentrated</dt>
+                        <dd>A short list of high-conviction positions, each with a written thesis.</dd>
+                    </div>
+                    <div>
+                        <dt>No leverage</dt>
+                        <dd>Every position is fully paid for. No margin and no borrowed money.</dd>
+                    </div>
+                    <div>
+                        <dt>Own capital</dt>
+                        <dd>Proprietary capital only. The fund does not accept outside investors.</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2 class="statement">How we invest</h2>
+                    <a class="text-link" href="investment-approach.html">Read the full approach</a>
+                </div>
+                <ul class="rows">
+                    <li class="row">
+                        <h3 class="row-title">Start upstream</h3>
+                        <p class="row-text">Begin with where AI capability is heading and work out what it will run short of: memory, compute, power, security. Scarcity shows up upstream before it reaches anyone's guidance.</p>
+                    </li>
+                    <li class="row">
+                        <h3 class="row-title">Prefer cash to promises</h3>
+                        <p class="row-text">Own businesses that can return much of their value in cash over the next few years, rather than ones whose price depends on decades of protection that AI is eroding.</p>
+                    </li>
+                    <li class="row">
+                        <h3 class="row-title">Sell on the evidence</h3>
+                        <p class="row-text">Every position has written exit criteria tied to operating data. Positions are sold when the data breaks the thesis, not when the share price moves.</p>
+                    </li>
                 </ul>
             </div>
-            <div class="values-founding-right">
-                <div class="section-label-white">OUR MANDATE</div>
-                <p class="founding-text">
-                    Vanstadt invests only its principal's capital and accepts no outside investors. Its purpose is to build a public, verifiable record of investment judgment: positions disclosed, theses written down before the outcome is known, results measured against the S&amp;P 500, and mistakes reported alongside the wins.
-                </p>
-                <a class="video-button" href="letters.html">READ THE LETTERS</a>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
+        <section class="section section-lime">
+            <div class="wrap band">
+                <h2 class="statement">Every position disclosed. Every quarter measured.</h2>
+                <a class="pill pill-dark" href="letters.html">Read the letters</a>
+            </div>
+        </section>
+    </main>
+
     <footer class="footer">
-        <div class="footer-main">
-            <div class="footer-container">
-                <div class="footer-column">
-                    <div class="footer-label">EXPLORE</div>
-                    <ul class="footer-links">
-                        <li><a href="index.html">Home</a></li>
+        <div class="wrap">
+            <div class="footer-top">
+                <div>
+                    <a href="index.html" class="wordmark">Vanstadt <span>Capital</span></a>
+                    <p class="footer-tagline">A proprietary, long-only fund investing in the companies the AI build-out depends on.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Fund</h3>
+                    <ul>
                         <li><a href="investment-approach.html">Approach</a></li>
                         <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="risk-framework.html">Risk framework</a></li>
                     </ul>
                 </div>
-                <div class="footer-column">
-                    <div class="footer-label">RESOURCES</div>
-                    <ul class="footer-links">
-                        <li><a href="risk-framework.html">Risk Framework</a></li>
+                <div class="footer-col">
+                    <h3>Research</h3>
+                    <ul>
                         <li><a href="letters.html">Letters</a></li>
+                        <li><a href="https://www.linkedin.com/company/vanstadt/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
                     </ul>
-                </div>
-                <div class="footer-column footer-column-right">
-                    <img src="vanstadt.png" alt="Vanstadt Capital" class="footer-logo">
-                    <a href="https://www.linkedin.com/company/vanstadt/" target="_blank" rel="noopener noreferrer" class="linkedin-icon" aria-label="LinkedIn">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="geometricPrecision">
-                            <path d="M20.447 20.452H16.893V14.883C16.893 13.555 16.866 11.846 15.041 11.846C13.188 11.846 12.905 13.291 12.905 14.785V20.452H9.351V9H12.765V10.561H12.811C13.288 8.618 14.988 7.592 17.131 7.592C21.503 7.592 22.447 10.237 22.447 14.169V20.452H20.447ZM5.337 7.433C4.193 7.433 3.274 6.507 3.274 5.367C3.274 4.228 4.194 3.305 5.337 3.305C6.477 3.305 7.394 4.228 7.394 5.367C7.394 6.507 6.476 7.433 5.337 7.433ZM7.119 20.452H3.555V9H7.119V20.452ZM23.667 0H0.331C0.148 0 0 0.147 0 0.331V23.669C0 23.852 0.148 24 0.331 24H23.666C23.85 24 24 23.852 24 23.669V0.331C24 0.147 23.85 0 23.667 0Z" fill="currentColor" stroke="none"/>
-                        </svg>
-                    </a>
                 </div>
             </div>
-        </div>
-        <div class="footer-bottom">
-            <div class="footer-bottom-container">
-                <div class="footer-legal">
-                    <span>&copy; 2026 Vanstadt Capital. All rights reserved.</span>
-                </div>
-                <p class="footer-disclaimer">Vanstadt Capital is a proprietary investment vehicle that invests only the principal's own capital. It does not accept outside investors or capital, is not a registered investment adviser, and does not provide investment advice. Nothing on this site is a recommendation or an offer to buy or sell any security. Views are the principal's own and may change without notice. The fund may hold, add to, trim or exit any position discussed at any time.</p>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Vanstadt Capital</span>
+                <p>Vanstadt Capital is a proprietary investment vehicle that invests only its principal's own capital. It does not accept outside investors or capital, is not a registered investment adviser and does not provide investment advice. Nothing on this site is a recommendation or an offer to buy or sell any security. Views may change without notice, and the fund may hold, add to, trim or exit any position discussed at any time.</p>
             </div>
         </div>
     </footer>
     <script>
-        // Hero video plays the 1:40-2:30 segment on a loop
-        const LOOP_START_TIME = 100;
-        const LOOP_END_TIME = 150;
-        const heroVideo = document.querySelector('.hero-video');
-        if (heroVideo) {
-            heroVideo.addEventListener('loadedmetadata', function () {
-                heroVideo.currentTime = LOOP_START_TIME;
-                heroVideo.addEventListener('timeupdate', function () {
-                    if (heroVideo.currentTime >= LOOP_END_TIME) {
-                        heroVideo.currentTime = LOOP_START_TIME;
-                    }
+        // Plays the 1:40 to 2:30 segment of the hero video on a loop
+        const START = 100;
+        const END = 150;
+        const video = document.querySelector('.hero-video');
+        if (video) {
+            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                video.removeAttribute('autoplay');
+                video.pause();
+            }
+            video.addEventListener('loadedmetadata', () => {
+                video.currentTime = START;
+                video.addEventListener('timeupdate', () => {
+                    if (video.currentTime >= END) video.currentTime = START;
                 });
             });
         }
