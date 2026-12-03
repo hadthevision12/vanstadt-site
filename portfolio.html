@@ -4,8 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio | Vanstadt Capital</title>
-    <meta name="description" content="Every position held by Vanstadt Capital, grouped by theme.">
+    <meta name="description" content="Every position held by Vanstadt Capital, the thesis behind it and what would make the fund sell.">
     <meta name="theme-color" content="#000000">
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta property="og:site_name" content="Vanstadt Capital">
+    <meta property="og:title" content="Portfolio | Vanstadt Capital">
+    <meta property="og:description" content="Every position held by Vanstadt Capital, the thesis behind it and what would make the fund sell.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vanstadt.com/portfolio.html">
+    <meta property="og:image" content="https://vanstadt.com/images/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://vanstadt.com/images/og.jpg">
     <script>document.documentElement.classList.add('js');</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,38 +39,119 @@
         <section class="page-head">
             <div class="wrap">
                 <h1 class="page-title">Current positions.</h1>
-                <p class="page-intro">Every holding in the fund, grouped by theme. Positions are disclosed so the record can be checked. Position sizes are not.</p>
+                <p class="page-intro">Every holding in the fund, the reasoning behind it and what would make us sell. Positions are disclosed so the record can be checked. Position sizes are not.</p>
             </div>
         </section>
 
-        <section>
+        <section class="perf">
             <div class="wrap">
-                <dl class="board-summary">
-                    <div><dt>Positions</dt><dd>10</dd></div>
-                    <div><dt>Themes</dt><dd>4</dd></div>
-                    <div><dt>Strategy</dt><dd>Long-only</dd></div>
-                    <div><dt>Updated</dt><dd>Dec 2026</dd></div>
-                </dl>
-
-                <div class="mix">
-                    <div class="mix-head">
-                        <h2>Positions by theme</h2>
-                        <p>Share of holdings by count, not by weight</p>
+                <div class="perf-head">
+                    <div>
+                        <p class="perf-label">Current holdings, back-tested</p>
+                        <div class="perf-figures">
+                            <div class="perf-fig perf-fig-fund"><span class="perf-key"><i></i>Vanstadt holdings</span><b data-out="fund">+148.8%</b></div>
+                            <div class="perf-fig perf-fig-spx"><span class="perf-key"><i></i>S&amp;P 500</span><b data-out="spx">+28.6%</b></div>
+                        </div>
+                        <p class="perf-when" data-out="when">January 2025 to today</p>
                     </div>
-                    <div class="mix-bar" role="img" aria-label="AI labs and compute: 4 positions, Semiconductors and memory: 2 positions, AI security: 1 positions, Diversifiers: 3 positions">
-                    <span class="t-labs" style="width:40%" title="AI labs and compute: 4"></span>
-                    <span class="t-semis" style="width:20%" title="Semiconductors and memory: 2"></span>
-                    <span class="t-security" style="width:10%" title="AI security: 1"></span>
-                    <span class="t-diversifiers" style="width:30%" title="Diversifiers: 3"></span>
+                    <div class="filters perf-range" role="group" aria-label="Time range">
+                        <button class="filter" type="button" data-range="all" aria-pressed="true">Since 2025</button>
+                        <button class="filter" type="button" data-range="2025" aria-pressed="false">2025</button>
+                        <button class="filter" type="button" data-range="2026" aria-pressed="false">2026</button>
                     </div>
-                    <ul class="mix-legend">
-                    <li><i class="t-labs"></i>AI labs and compute <b>4</b></li>
-                    <li><i class="t-semis"></i>Semiconductors and memory <b>2</b></li>
-                    <li><i class="t-security"></i>AI security <b>1</b></li>
-                    <li><i class="t-diversifiers"></i>Diversifiers <b>3</b></li>
-                    </ul>
                 </div>
+                <div class="perf-chart" role="img" aria-label="Line chart: today's holdings, equal-weighted, returned +148.8% since January 2025 against +28.6% for the S&amp;P 500.">
+                    <svg class="perf-svg" preserveAspectRatio="none"></svg>
+                    <div class="perf-tip" aria-hidden="true"></div>
+                </div>
+                <p class="perf-note">Hypothetical. This chart shows how today's ten holdings would have performed since January 2025 if held in equal weights and rebalanced monthly. It is not the fund's actual performance: the fund did not hold these positions over this whole period, and choosing positions with hindsight flatters the result. SpaceX, SK hynix and Anthropic are included from their first full month of trading in the US. Returns use month-end prices adjusted for dividends and splits, with the latest month to date. The S&amp;P 500 is shown as SPY, including dividends.</p>
+            </div>
+        </section>
 
+        <section class="exposure reveal">
+            <div class="wrap">
+                <h2 class="sub-title">Exposure</h2>
+                <div class="exp-grid">
+                    <div class="exp-panel">
+                        <h3>By theme</h3>
+                        <ul class="exp-rows">
+                            <li>
+                                <div class="exp-row-head"><span>AI labs and compute</span><b>4</b></div>
+                                <div class="exp-bar"><span style="width:40%"></span></div>
+                                <p class="exp-tickers">ANT, WULF, SPCX, GOOG</p>
+                            </li>
+                            <li>
+                                <div class="exp-row-head"><span>Semiconductors and memory</span><b>2</b></div>
+                                <div class="exp-bar"><span style="width:20%"></span></div>
+                                <p class="exp-tickers">SKHY, AMD</p>
+                            </li>
+                            <li>
+                                <div class="exp-row-head"><span>AI security</span><b>1</b></div>
+                                <div class="exp-bar"><span style="width:10%"></span></div>
+                                <p class="exp-tickers">PANW</p>
+                            </li>
+                            <li>
+                                <div class="exp-row-head"><span>Diversifiers</span><b>3</b></div>
+                                <div class="exp-bar"><span style="width:30%"></span></div>
+                                <p class="exp-tickers">NBIX, C, MTRN</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="exp-panel">
+                        <h3>By company size</h3>
+                        <ul class="exp-rows">
+                            <li>
+                                <div class="exp-row-head"><span>Over $100B</span><b>7</b></div>
+                                <div class="exp-bar"><span style="width:70%"></span></div>
+                                <p class="exp-tickers">ANT, SPCX, GOOG, SKHY, AMD, PANW, C</p>
+                            </li>
+                            <li>
+                                <div class="exp-row-head"><span>$10B to $100B</span><b>1</b></div>
+                                <div class="exp-bar"><span style="width:10%"></span></div>
+                                <p class="exp-tickers">NBIX</p>
+                            </li>
+                            <li>
+                                <div class="exp-row-head"><span>Under $10B</span><b>2</b></div>
+                                <div class="exp-bar"><span style="width:20%"></span></div>
+                                <p class="exp-tickers">WULF, MTRN</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="exp-panel">
+                        <h3>By country</h3>
+                        <ul class="exp-rows">
+                            <li>
+                                <div class="exp-row-head"><span>United States</span><b>9</b></div>
+                                <div class="exp-bar"><span style="width:90%"></span></div>
+                                <p class="exp-tickers">ANT, WULF, SPCX, GOOG, AMD, PANW, NBIX, C, MTRN</p>
+                            </li>
+                            <li>
+                                <div class="exp-row-head"><span>South Korea</span><b>1</b></div>
+                                <div class="exp-bar"><span style="width:10%"></span></div>
+                                <p class="exp-tickers">SKHY</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="exp-panel exp-structure">
+                        <h3>Structure</h3>
+                        <dl>
+                            <div><dt>Positions</dt><dd>10</dd></div>
+                            <div><dt>Direction</dt><dd>Long-only</dd></div>
+                            <div><dt>Leverage</dt><dd>None</dd></div>
+                            <div><dt>Weights</dt><dd>Not disclosed</dd></div>
+                        </dl>
+                    </div>
+                </div>
+                <p class="exp-note">Counts of positions, not weights.</p>
+            </div>
+        </section>
+
+        <section class="holdings">
+            <div class="wrap">
+                <div class="holdings-head">
+                    <h2 class="sub-title">Holdings</h2>
+                    <p>Select a position to read its thesis.</p>
+                </div>
                 <div class="filters" role="group" aria-label="Filter positions by theme">
                 <button class="filter" type="button" data-filter="all" aria-pressed="true">All <span>10</span></button>
                 <button class="filter" type="button" data-filter="labs" aria-pressed="false">AI labs and compute <span>4</span></button>
@@ -66,7 +159,6 @@
                 <button class="filter" type="button" data-filter="security" aria-pressed="false">AI security <span>1</span></button>
                 <button class="filter" type="button" data-filter="diversifiers" aria-pressed="false">Diversifiers <span>3</span></button>
                 </div>
-
                 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="m-labs" viewBox="0 0 200 140">
     <g fill="none" stroke="currentColor" stroke-width="1">
@@ -99,100 +191,167 @@
 </svg>
                 <ul class="cards">
                 <li class="card reveal" data-theme="labs" style="--stagger:0.00s">
-                    <div class="card-art art-labs">
-                        <svg class="card-motif" aria-hidden="true"><use href="#m-labs"/></svg>
-                        <span class="card-ticker">ANT</span>
-                    </div>
-                    <h2 class="card-name">Anthropic</h2>
-                    <p class="card-desc">Frontier AI lab that develops the Claude family of models for consumers, developers and enterprises.</p>
-                    <span class="card-theme"><i class="t-labs"></i>AI labs and compute</span>
+                    <button class="card-open" type="button" data-ticker="ANT" aria-haspopup="dialog">
+                        <span class="card-art art-labs">
+                            <svg class="card-motif" aria-hidden="true"><use href="#m-labs"/></svg>
+                            <span class="card-ticker">ANT</span>
+                        </span>
+                        <span class="card-name">Anthropic</span>
+                        <span class="card-desc">Frontier AI lab that develops the Claude family of models for consumers, developers and enterprises.</span>
+                        <span class="card-foot">
+                            <span class="card-theme"><i class="t-labs"></i>AI labs and compute</span>
+                        </span>
+                    </button>
                 </li>
                 <li class="card reveal" data-theme="labs" style="--stagger:0.06s">
-                    <div class="card-art art-labs">
-                        <svg class="card-motif" aria-hidden="true"><use href="#m-labs"/></svg>
-                        <span class="card-ticker">WULF</span>
-                    </div>
-                    <h2 class="card-name">TeraWulf</h2>
-                    <p class="card-desc">Develops and owns data center campuses leased to AI labs and hyperscalers, including a long-term Anthropic lease in Kentucky.</p>
-                    <span class="card-theme"><i class="t-labs"></i>AI labs and compute</span>
+                    <button class="card-open" type="button" data-ticker="WULF" aria-haspopup="dialog">
+                        <span class="card-art art-labs">
+                            <svg class="card-motif" aria-hidden="true"><use href="#m-labs"/></svg>
+                            <span class="card-ticker">WULF</span>
+                        </span>
+                        <span class="card-name">TeraWulf</span>
+                        <span class="card-desc">Develops and owns data center campuses leased to AI labs and hyperscalers, including a long-term Anthropic lease in Kentucky.</span>
+                        <span class="card-foot">
+                            <span class="card-theme"><i class="t-labs"></i>AI labs and compute</span>
+                        </span>
+                    </button>
                 </li>
                 <li class="card reveal" data-theme="labs" style="--stagger:0.12s">
-                    <div class="card-art art-labs">
-                        <svg class="card-motif" aria-hidden="true"><use href="#m-labs"/></svg>
-                        <span class="card-ticker">SPCX</span>
-                    </div>
-                    <h2 class="card-name">SpaceX</h2>
-                    <p class="card-desc">Launch and satellite company that also rents large-scale AI compute to labs and hyperscalers on short-term contracts.</p>
-                    <span class="card-theme"><i class="t-labs"></i>AI labs and compute</span>
+                    <button class="card-open" type="button" data-ticker="SPCX" aria-haspopup="dialog">
+                        <span class="card-art art-labs">
+                            <svg class="card-motif" aria-hidden="true"><use href="#m-labs"/></svg>
+                            <span class="card-ticker">SPCX</span>
+                        </span>
+                        <span class="card-name">SpaceX</span>
+                        <span class="card-desc">Launch and satellite company that also rents large-scale AI compute to labs and hyperscalers on short-term contracts.</span>
+                        <span class="card-foot">
+                            <span class="card-theme"><i class="t-labs"></i>AI labs and compute</span>
+                        </span>
+                    </button>
                 </li>
                 <li class="card reveal" data-theme="labs" style="--stagger:0.18s">
-                    <div class="card-art art-labs">
-                        <svg class="card-motif" aria-hidden="true"><use href="#m-labs"/></svg>
-                        <span class="card-ticker">GOOG</span>
-                    </div>
-                    <h2 class="card-name">Alphabet</h2>
-                    <p class="card-desc">Parent of Google and developer of the Gemini models and TPU accelerators, which it now also sells to outside customers.</p>
-                    <span class="card-theme"><i class="t-labs"></i>AI labs and compute</span>
+                    <button class="card-open" type="button" data-ticker="GOOG" aria-haspopup="dialog">
+                        <span class="card-art art-labs">
+                            <svg class="card-motif" aria-hidden="true"><use href="#m-labs"/></svg>
+                            <span class="card-ticker">GOOG</span>
+                        </span>
+                        <span class="card-name">Alphabet</span>
+                        <span class="card-desc">Parent of Google and developer of the Gemini models and TPU accelerators, which it now also sells to outside customers.</span>
+                        <span class="card-foot">
+                            <span class="card-theme"><i class="t-labs"></i>AI labs and compute</span>
+                        </span>
+                    </button>
                 </li>
                 <li class="card reveal" data-theme="semis" style="--stagger:0.24s">
-                    <div class="card-art art-semis">
-                        <svg class="card-motif" aria-hidden="true"><use href="#m-semis"/></svg>
-                        <span class="card-ticker">SKHY</span>
-                    </div>
-                    <h2 class="card-name">SK hynix</h2>
-                    <p class="card-desc">Leading supplier of high-bandwidth memory and DRAM for AI accelerators and servers.</p>
-                    <span class="card-theme"><i class="t-semis"></i>Semiconductors and memory</span>
+                    <button class="card-open" type="button" data-ticker="SKHY" aria-haspopup="dialog">
+                        <span class="card-art art-semis">
+                            <svg class="card-motif" aria-hidden="true"><use href="#m-semis"/></svg>
+                            <span class="card-ticker">SKHY</span>
+                        </span>
+                        <span class="card-name">SK hynix</span>
+                        <span class="card-desc">Leading supplier of high-bandwidth memory and DRAM for AI accelerators and servers.</span>
+                        <span class="card-foot">
+                            <span class="card-theme"><i class="t-semis"></i>Semiconductors and memory</span>
+                        </span>
+                    </button>
                 </li>
                 <li class="card reveal" data-theme="semis" style="--stagger:0.00s">
-                    <div class="card-art art-semis">
-                        <svg class="card-motif" aria-hidden="true"><use href="#m-semis"/></svg>
-                        <span class="card-ticker">AMD</span>
-                    </div>
-                    <h2 class="card-name">Advanced Micro Devices</h2>
-                    <p class="card-desc">Designs CPUs and Instinct GPU accelerators for data centers, PCs and embedded systems.</p>
-                    <span class="card-theme"><i class="t-semis"></i>Semiconductors and memory</span>
+                    <button class="card-open" type="button" data-ticker="AMD" aria-haspopup="dialog">
+                        <span class="card-art art-semis">
+                            <svg class="card-motif" aria-hidden="true"><use href="#m-semis"/></svg>
+                            <span class="card-ticker">AMD</span>
+                        </span>
+                        <span class="card-name">Advanced Micro Devices</span>
+                        <span class="card-desc">Designs CPUs and Instinct GPU accelerators for data centers, PCs and embedded systems.</span>
+                        <span class="card-foot">
+                            <span class="card-theme"><i class="t-semis"></i>Semiconductors and memory</span>
+                        </span>
+                    </button>
                 </li>
                 <li class="card reveal" data-theme="security" style="--stagger:0.06s">
-                    <div class="card-art art-security">
-                        <svg class="card-motif" aria-hidden="true"><use href="#m-security"/></svg>
-                        <span class="card-ticker">PANW</span>
-                    </div>
-                    <h2 class="card-name">Palo Alto Networks</h2>
-                    <p class="card-desc">Cybersecurity platform spanning network, cloud and AI security, including the shift to post-quantum encryption.</p>
-                    <span class="card-theme"><i class="t-security"></i>AI security</span>
+                    <button class="card-open" type="button" data-ticker="PANW" aria-haspopup="dialog">
+                        <span class="card-art art-security">
+                            <svg class="card-motif" aria-hidden="true"><use href="#m-security"/></svg>
+                            <span class="card-ticker">PANW</span>
+                        </span>
+                        <span class="card-name">Palo Alto Networks</span>
+                        <span class="card-desc">Cybersecurity platform spanning network, cloud and AI security, including the shift to post-quantum encryption.</span>
+                        <span class="card-foot">
+                            <span class="card-theme"><i class="t-security"></i>AI security</span>
+                        </span>
+                    </button>
                 </li>
                 <li class="card reveal" data-theme="diversifiers" style="--stagger:0.12s">
-                    <div class="card-art art-diversifiers">
-                        <svg class="card-motif" aria-hidden="true"><use href="#m-diversifiers"/></svg>
-                        <span class="card-ticker">NBIX</span>
-                    </div>
-                    <h2 class="card-name">Neurocrine Biosciences</h2>
-                    <p class="card-desc">Biopharmaceutical company whose medicines include Ingrezza, Crenessity and Vykat XR.</p>
-                    <span class="card-theme"><i class="t-diversifiers"></i>Diversifiers</span>
+                    <button class="card-open" type="button" data-ticker="NBIX" aria-haspopup="dialog">
+                        <span class="card-art art-diversifiers">
+                            <svg class="card-motif" aria-hidden="true"><use href="#m-diversifiers"/></svg>
+                            <span class="card-ticker">NBIX</span>
+                        </span>
+                        <span class="card-name">Neurocrine Biosciences</span>
+                        <span class="card-desc">Biopharmaceutical company whose medicines include Ingrezza, Crenessity and Vykat XR.</span>
+                        <span class="card-foot">
+                            <span class="card-theme"><i class="t-diversifiers"></i>Diversifiers</span>
+                        </span>
+                    </button>
                 </li>
                 <li class="card reveal" data-theme="diversifiers" style="--stagger:0.18s">
-                    <div class="card-art art-diversifiers">
-                        <svg class="card-motif" aria-hidden="true"><use href="#m-diversifiers"/></svg>
-                        <span class="card-ticker">C</span>
-                    </div>
-                    <h2 class="card-name">Citigroup</h2>
-                    <p class="card-desc">Global bank serving corporate, institutional and consumer clients.</p>
-                    <span class="card-theme"><i class="t-diversifiers"></i>Diversifiers</span>
+                    <button class="card-open" type="button" data-ticker="C" aria-haspopup="dialog">
+                        <span class="card-art art-diversifiers">
+                            <svg class="card-motif" aria-hidden="true"><use href="#m-diversifiers"/></svg>
+                            <span class="card-ticker">C</span>
+                        </span>
+                        <span class="card-name">Citigroup</span>
+                        <span class="card-desc">Global bank serving corporate, institutional and consumer clients.</span>
+                        <span class="card-foot">
+                            <span class="card-theme"><i class="t-diversifiers"></i>Diversifiers</span>
+                        </span>
+                    </button>
                 </li>
                 <li class="card reveal" data-theme="diversifiers" style="--stagger:0.24s">
-                    <div class="card-art art-diversifiers">
-                        <svg class="card-motif" aria-hidden="true"><use href="#m-diversifiers"/></svg>
-                        <span class="card-ticker">MTRN</span>
-                    </div>
-                    <h2 class="card-name">Materion</h2>
-                    <p class="card-desc">Supplier of advanced materials used in semiconductors, aerospace, defense and energy.</p>
-                    <span class="card-theme"><i class="t-diversifiers"></i>Diversifiers</span>
+                    <button class="card-open" type="button" data-ticker="MTRN" aria-haspopup="dialog">
+                        <span class="card-art art-diversifiers">
+                            <svg class="card-motif" aria-hidden="true"><use href="#m-diversifiers"/></svg>
+                            <span class="card-ticker">MTRN</span>
+                        </span>
+                        <span class="card-name">Materion</span>
+                        <span class="card-desc">Supplier of advanced materials used in semiconductors, aerospace, defense and energy.</span>
+                        <span class="card-foot">
+                            <span class="card-theme"><i class="t-diversifiers"></i>Diversifiers</span>
+                        </span>
+                    </button>
                 </li>
                 </ul>
-
-                <p class="board-note">Positions as of December 2026. Weights are not disclosed, and changes are reported in the quarterly letters. The fund may add to, trim or exit any position at any time without notice. This list is not a recommendation to buy or sell any security.</p>
+                <p class="board-note">The fund may add to, trim or exit any position at any time without notice. Changes are reported in the quarterly letters. Nothing on this page is a recommendation to buy or sell any security.</p>
             </div>
         </section>
+
+        <div class="drawer-scrim" hidden></div>
+        <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-name" hidden>
+            <div class="drawer-inner">
+                <button class="drawer-close" type="button" aria-label="Close">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+                </button>
+                <div class="drawer-art">
+                    <svg class="card-motif" aria-hidden="true"><use href="#m-labs"/></svg>
+                    <span class="drawer-ticker"></span>
+                </div>
+                <h2 class="drawer-name" id="drawer-name"></h2>
+                <p class="drawer-theme"><i></i><span></span></p>
+                <div class="drawer-block">
+                    <h3>Thesis</h3>
+                    <p class="drawer-thesis"></p>
+                </div>
+                <div class="drawer-block">
+                    <h3>What we watch</h3>
+                    <ul class="drawer-watch"></ul>
+                </div>
+                <div class="drawer-block drawer-sell">
+                    <h3>What would make us sell</h3>
+                    <p class="drawer-sellp"></p>
+                </div>
+                <p class="drawer-note">Our view, which may change at any time. Not a recommendation to buy or sell.</p>
+            </div>
+        </aside>
     </main>
 
     <footer class="footer">
@@ -210,8 +369,9 @@
                     </ul>
                 </div>
                 <div class="footer-col">
-                    <h3>Follow</h3>
+                    <h3>Contact</h3>
                     <ul>
+                        <li><a href="mailto:vanstadtcapital@gmail.com">vanstadtcapital@gmail.com</a></li>
                         <li><a href="https://www.linkedin.com/company/vanstadt/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
                     </ul>
                 </div>
@@ -223,18 +383,202 @@
         </div>
     </footer>
     <script>
-        // Theme filter for the positions board
-        const buttons = document.querySelectorAll('.filter');
-        const cards = document.querySelectorAll('.card');
-        buttons.forEach((button) => {
-            button.addEventListener('click', () => {
-                const theme = button.dataset.filter;
-                buttons.forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
-                cards.forEach((card) => {
-                    card.hidden = theme !== 'all' && card.dataset.theme !== theme;
+        (() => {
+            const THESES = {"ANT": {"name": "Anthropic", "theme": "AI labs and compute", "themeKey": "labs", "thesis": "Anthropic is the most direct way to own the model layer. Its lead in enterprise and coding work compounds as each model generation gets more capable, and the public listing finally lets the fund hold a frontier lab outright.", "watch": ["Revenue run-rate growth, quarter on quarter", "Enterprise and API share against the other frontier labs"], "sell": "Revenue growth falls below the growth in its compute spend for two consecutive quarters, or a competitor holds a clear capability lead for more than one model cycle."}, "WULF": {"name": "TeraWulf", "theme": "AI labs and compute", "themeKey": "labs", "thesis": "Power is the binding constraint on AI compute. TeraWulf turns energized land into long-term leases with AI labs and hyperscalers, including Anthropic in Kentucky, which converts scarce megawatts into contracted cash flow.", "watch": ["Megawatts energized against the published schedule", "New lease signings and pricing per megawatt"], "sell": "Construction delays or financing stress push capacity out by more than two quarters, or new leases are signed at prices that no longer cover rising build costs."}, "SPCX": {"name": "SpaceX", "theme": "AI labs and compute", "themeKey": "labs", "thesis": "SpaceX pairs a near-monopoly in launch and a cash-generating Starlink business with a growing role renting large-scale AI compute. The fund owns it for the compute and the cash flow underneath it.", "watch": ["Starlink revenue and subscriber growth", "Renewal and repricing of its short-term compute contracts"], "sell": "Compute contracts roll off without renewal, or the valuation comes to rest on projects that are years from revenue."}, "GOOG": {"name": "Alphabet", "theme": "AI labs and compute", "themeKey": "labs", "thesis": "Alphabet owns the full stack: its own TPU chips, the Gemini models, a large cloud business and the world's biggest distribution. Selling TPUs to outside customers opens a second route into the compute build-out.", "watch": ["Google Cloud growth and contracted backlog", "Revenue from TPUs sold or rented to outside customers"], "sell": "Search revenue erodes faster than Cloud and TPU revenue can replace it."}, "SKHY": {"name": "SK hynix", "theme": "Semiconductors and memory", "themeKey": "semis", "thesis": "High-bandwidth memory is one of the tightest constraints in AI hardware, and SK hynix is its leading supplier. Long contracts and limited competition give it pricing power while supply stays short.", "watch": ["HBM contract prices and contract length", "Share of next-generation HBM supply against Samsung and Micron"], "sell": "HBM prices start falling as competitors' supply catches up, or SK hynix loses share in the next memory generation."}, "AMD": {"name": "Advanced Micro Devices", "theme": "Semiconductors and memory", "themeKey": "semis", "thesis": "AMD is the credible second source of AI accelerators and a share gainer in data center CPUs. Every large buyer wants an alternative to a single GPU supplier, and AMD is the one with shipping product.", "watch": ["Instinct GPU revenue and new hyperscaler deployments", "Data center CPU market share"], "sell": "Its GPU roadmap slips a generation behind, or a legal or export ruling materially limits its data center sales."}, "PANW": {"name": "Palo Alto Networks", "theme": "AI security", "themeKey": "security", "thesis": "AI widens the attack surface of every company, and the move to post-quantum encryption forces a once-a-generation upgrade cycle. Palo Alto is the platform most large enterprises consolidate onto.", "watch": ["Growth in next-generation security recurring revenue", "Large platform consolidation deals"], "sell": "Growth slows to the level of the overall security market while the stock keeps a premium valuation."}, "NBIX": {"name": "Neurocrine Biosciences", "theme": "Diversifiers", "themeKey": "diversifiers", "thesis": "A diversifier with its own cycle. Neurocrine generates cash from Ingrezza and is launching Crenessity and Vykat XR, so its results depend on prescriptions, not on AI spending.", "watch": ["Prescription growth for Crenessity and Vykat XR", "Ingrezza pricing, including any Medicare price negotiation"], "sell": "Price pressure on Ingrezza, including from Medicare negotiation, cuts its economics by more than the new launches can make up."}, "C": {"name": "Citigroup", "theme": "Diversifiers", "themeKey": "diversifiers", "thesis": "A diversifier tied to the credit and rates cycle rather than to AI. Citigroup is simplifying its business and returning capital, and its valuation discount to peers has room to close.", "watch": ["Return on tangible common equity against management's target", "Pace of share buybacks"], "sell": "It reaches its return targets and the discount to peers has closed, or credit losses begin to rise."}, "MTRN": {"name": "Materion", "theme": "Diversifiers", "themeKey": "diversifiers", "thesis": "Materion supplies advanced materials used in chipmaking, aerospace and defense. It benefits from chip demand without the valuation of a chip company, and defense demand steadies the business.", "watch": ["Growth in its semiconductor materials segment", "Operating margins"], "sell": "Demand for semiconductor materials turns down, or margins fall back to where they were before the AI cycle."}};
+            const PERF = {"labels": ["2024-12", "2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12-03"], "fund": [100.0, 102.66, 92.19, 81.62, 82.15, 90.34, 100.54, 112.09, 130.31, 140.75, 163.78, 163.97, 158.14, 166.54, 164.87, 160.55, 208.64, 255.65, 283.76, 241.07, 253.15, 268.6, 234.54, 231.57, 248.81], "spx": [100.0, 102.69, 101.38, 95.73, 94.9, 100.87, 106.05, 108.49, 110.72, 114.66, 117.4, 117.63, 117.72, 119.45, 118.42, 112.57, 124.4, 130.95, 129.6, 129.64, 133.12, 132.68, 131.48, 127.51, 128.6]};
+            const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+            // ---------- Theme filter
+            const filterButtons = document.querySelectorAll('.holdings .filter');
+            const cards = document.querySelectorAll('.card');
+            filterButtons.forEach((button) => {
+                button.addEventListener('click', () => {
+                    const theme = button.dataset.filter;
+                    filterButtons.forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
+                    cards.forEach((card) => {
+                        card.hidden = theme !== 'all' && card.dataset.theme !== theme;
+                    });
                 });
             });
-        });
+
+            // ---------- Thesis drawer
+            const drawer = document.querySelector('.drawer');
+            const scrim = document.querySelector('.drawer-scrim');
+            const closeBtn = drawer.querySelector('.drawer-close');
+            let opener = null;
+            const fill = (t) => {
+                const d = THESES[t];
+                drawer.querySelector('.drawer-ticker').textContent = t;
+                drawer.querySelector('.drawer-name').textContent = d.name;
+                drawer.querySelector('.drawer-theme span').textContent = d.theme;
+                drawer.querySelector('.drawer-theme i').className = 't-' + d.themeKey;
+                drawer.querySelector('.drawer-art').className = 'drawer-art art-' + d.themeKey;
+                drawer.querySelector('.drawer-art use').setAttribute('href', '#m-' + d.themeKey);
+                drawer.querySelector('.drawer-thesis').textContent = d.thesis;
+                drawer.querySelector('.drawer-sellp').textContent = d.sell;
+                const ul = drawer.querySelector('.drawer-watch');
+                ul.innerHTML = '';
+                d.watch.forEach((w) => { const li = document.createElement('li'); li.textContent = w; ul.appendChild(li); });
+            };
+            const open = (t, btn) => {
+                opener = btn;
+                fill(t);
+                drawer.hidden = false;
+                scrim.hidden = false;
+                document.body.classList.add('drawer-locked');
+                requestAnimationFrame(() => { drawer.classList.add('is-open'); scrim.classList.add('is-open'); });
+                closeBtn.focus({ preventScroll: true });
+            };
+            const close = () => {
+                drawer.classList.remove('is-open');
+                scrim.classList.remove('is-open');
+                document.body.classList.remove('drawer-locked');
+                setTimeout(() => { drawer.hidden = true; scrim.hidden = true; }, reduce ? 0 : 420);
+                if (opener) opener.focus({ preventScroll: true });
+            };
+            document.querySelectorAll('.card-open').forEach((btn) => {
+                btn.addEventListener('click', () => open(btn.dataset.ticker, btn));
+            });
+            closeBtn.addEventListener('click', close);
+            scrim.addEventListener('click', close);
+            document.addEventListener('keydown', (e) => {
+                if (drawer.hidden) return;
+                if (e.key === 'Escape') close();
+                if (e.key === 'Tab') {
+                    const f = drawer.querySelectorAll('button, a[href]');
+                    const first = f[0], last = f[f.length - 1];
+                    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+                    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+                }
+            });
+
+            // ---------- Performance chart
+            const chart = document.querySelector('.perf-chart');
+            const svg = chart.querySelector('.perf-svg');
+            const tip = chart.querySelector('.perf-tip');
+            const outFund = document.querySelector('[data-out="fund"]');
+            const outSpx = document.querySelector('[data-out="spx"]');
+            const outWhen = document.querySelector('[data-out="when"]');
+            const rangeButtons = document.querySelectorAll('.perf-range .filter');
+            const NS = 'http://www.w3.org/2000/svg';
+            const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+            const label = (k) => k.length > 7 ? 'Today' : `${MONTHS[+k.slice(5, 7) - 1]} ${k.slice(0, 4)}`;
+            const short = (k) => k.length > 7 ? 'Today' : `${MONTHS[+k.slice(5, 7) - 1].slice(0, 3)} ${k.slice(2, 4)}`;
+            const fmt = (v) => `${v >= 0 ? '+' : '−'}${Math.abs(v).toFixed(1)}%`;
+            const i2025 = PERF.labels.indexOf('2025-12');
+            const RANGES = {
+                all: [0, PERF.labels.length - 1, 'January 2025 to today'],
+                2025: [0, i2025, 'Calendar year 2025'],
+                2026: [i2025, PERF.labels.length - 1, 'January 2026 to today'],
+            };
+            let range = 'all';
+            let geo = null;
+
+            const el = (name, attrs) => {
+                const n = document.createElementNS(NS, name);
+                for (const k in attrs) n.setAttribute(k, attrs[k]);
+                return n;
+            };
+
+            const draw = () => {
+                const [a, b] = RANGES[range];
+                const W = chart.clientWidth, H = chart.clientHeight;
+                const padT = 16, padB = 34, padR = 8;
+                svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+                svg.innerHTML = '';
+                const f = PERF.fund.slice(a, b + 1).map((v, i, arr) => (v / arr[0] - 1) * 100);
+                const s = PERF.spx.slice(a, b + 1).map((v, i, arr) => (v / arr[0] - 1) * 100);
+                const labels = PERF.labels.slice(a, b + 1);
+                const lo = Math.min(0, ...f, ...s), hi = Math.max(...f, ...s);
+                const x = (i) => (i / (labels.length - 1)) * (W - padR);
+                const y = (v) => padT + (1 - (v - lo) / (hi - lo)) * (H - padT - padB);
+                geo = { f, s, labels, x, y, W, H, padB };
+
+                // zero line
+                svg.appendChild(el('line', { class: 'perf-zero', x1: 0, x2: W - padR, y1: y(0), y2: y(0) }));
+                // axis labels: start, middle, end
+                [0, Math.floor((labels.length - 1) / 2), labels.length - 1].forEach((i, k) => {
+                    const t = el('text', { class: 'perf-axis', x: x(i), y: H - 10, 'text-anchor': k === 0 ? 'start' : k === 2 ? 'end' : 'middle' });
+                    t.textContent = short(labels[i]);
+                    svg.appendChild(t);
+                });
+                const line = (data, cls) => {
+                    const d = data.map((v, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' ');
+                    return el('path', { class: cls, d });
+                };
+                // soft area under the fund line
+                const area = el('path', {
+                    class: 'perf-area',
+                    d: f.map((v, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' ') + ` L${x(f.length - 1)},${y(lo)} L0,${y(lo)} Z`,
+                });
+                const defs = el('defs', {});
+                defs.innerHTML = '<linearGradient id="perfFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2D5BFF" stop-opacity=".32"/><stop offset="1" stop-color="#2D5BFF" stop-opacity="0"/></linearGradient>';
+                svg.appendChild(defs);
+                svg.appendChild(area);
+                svg.appendChild(line(s, 'perf-line perf-line-spx'));
+                const fl = line(f, 'perf-line perf-line-fund');
+                svg.appendChild(fl);
+                if (!reduce) {
+                    const len = fl.getTotalLength();
+                    fl.style.strokeDasharray = len;
+                    fl.style.strokeDashoffset = len;
+                    fl.getBoundingClientRect();
+                    fl.style.transition = 'stroke-dashoffset 1.4s cubic-bezier(0.4, 0, 0.2, 1)';
+                    fl.style.strokeDashoffset = 0;
+                }
+                // end dots
+                svg.appendChild(el('circle', { class: 'perf-dot perf-dot-spx', cx: x(s.length - 1), cy: y(s[s.length - 1]), r: 4 }));
+                svg.appendChild(el('circle', { class: 'perf-dot perf-dot-fund', cx: x(f.length - 1), cy: y(f[f.length - 1]), r: 5 }));
+                // scrubber
+                svg.appendChild(el('line', { class: 'perf-scrub', x1: 0, x2: 0, y1: padT, y2: H - padB }));
+                svg.appendChild(el('circle', { class: 'perf-scrub-dot perf-scrub-spx', r: 4, cx: -10, cy: -10 }));
+                svg.appendChild(el('circle', { class: 'perf-scrub-dot perf-scrub-fund', r: 5, cx: -10, cy: -10 }));
+                setReadout(f.length - 1);
+                outWhen.textContent = RANGES[range][2];
+            };
+
+            const setReadout = (i) => {
+                outFund.textContent = fmt(geo.f[i]);
+                outSpx.textContent = fmt(geo.s[i]);
+            };
+
+            const scrub = (clientX) => {
+                const r = chart.getBoundingClientRect();
+                const n = geo.labels.length - 1;
+                const i = Math.max(0, Math.min(n, Math.round(((clientX - r.left) / (geo.W - 8)) * n)));
+                const xi = geo.x(i);
+                chart.classList.add('is-scrubbing');
+                const line = svg.querySelector('.perf-scrub');
+                line.setAttribute('x1', xi); line.setAttribute('x2', xi);
+                const df = svg.querySelector('.perf-scrub-fund'), ds = svg.querySelector('.perf-scrub-spx');
+                df.setAttribute('cx', xi); df.setAttribute('cy', geo.y(geo.f[i]));
+                ds.setAttribute('cx', xi); ds.setAttribute('cy', geo.y(geo.s[i]));
+                tip.textContent = label(geo.labels[i]);
+                tip.style.left = `${Math.max(40, Math.min(geo.W - 40, xi))}px`;
+                setReadout(i);
+                outWhen.textContent = `${label(geo.labels[0])} to ${label(geo.labels[i])}`;
+            };
+            const endScrub = () => {
+                chart.classList.remove('is-scrubbing');
+                setReadout(geo.labels.length - 1);
+                outWhen.textContent = RANGES[range][2];
+            };
+            chart.addEventListener('pointermove', (e) => scrub(e.clientX));
+            chart.addEventListener('pointerdown', (e) => scrub(e.clientX));
+            chart.addEventListener('pointerleave', endScrub);
+            chart.addEventListener('pointerup', (e) => { if (e.pointerType !== 'mouse') endScrub(); });
+
+            rangeButtons.forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    range = btn.dataset.range;
+                    rangeButtons.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+                    draw();
+                });
+            });
+            let t;
+            window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(draw, 120); });
+            draw();
+        })();
     </script>
     <script>
         // Reveals blocks as they scroll into view
