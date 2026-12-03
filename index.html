@@ -177,7 +177,7 @@
             <div class="footer-top">
                 <div>
                     <a href="index.html" class="wordmark"><img src="images/logo-white.png" alt="Vanstadt Capital" width="843" height="159"></a>
-                    <p class="footer-tagline">A proprietary, long-only fund investing in what the AI build-out cannot run without. Based in New York City.</p>
+                    <p class="footer-tagline">A proprietary, long-only fund investing in what the AI build-out cannot run without.</p>
                 </div>
                 <div class="footer-col">
                     <h3>Fund</h3>
@@ -240,7 +240,7 @@
             };
             const io = new IntersectionObserver((entries) => {
                 entries.forEach((entry) => { if (entry.isIntersecting) activate(entry.target.dataset.layer); });
-            }, { rootMargin: window.innerWidth < 960 ? '-72% 0px -18% 0px' : '-45% 0px -45% 0px' });
+            }, { rootMargin: window.innerWidth < 960 ? '-55% 0px -30% 0px' : '-45% 0px -45% 0px' });
             steps.forEach((el) => io.observe(el));
             // Hovering a plate's paragraph also lights it
             steps.forEach((el) => el.addEventListener('mouseenter', () => activate(el.dataset.layer)));
