@@ -5790,3 +5790,96 @@ a.letter-row .letter-status {
         font-size: 17px;
     }
 }
+
+/* Line drawings in the variant rows */
+.vv-row {
+    grid-template-columns: 64px minmax(0, 1fr) clamp(160px, 17vw, 240px);
+    column-gap: 8px;
+}
+
+.vv-art {
+    grid-column: 3;
+    grid-row: 1 / span 3;
+    align-self: center;
+    padding-left: 24px;
+}
+
+.vv-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+
+.vv-svg .vk,
+.vv-svg .vk path,
+.vv-svg .vk circle {
+    fill: none;
+    stroke: #2A2A2A;
+    stroke-width: 1.1;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+}
+
+.vv-svg rect.vk {
+    fill: none;
+    stroke: #9A9A92;
+    stroke-width: 1;
+}
+
+.vv-svg .va {
+    fill: none;
+    stroke: var(--klein);
+    stroke-width: 1.6;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+}
+
+.vv-svg path.va[d$="Z"] {
+    fill: rgba(0, 47, 167, 0.1);
+}
+
+.vv-svg .va-fill {
+    fill: rgba(0, 47, 167, 0.14);
+    stroke: var(--klein);
+    stroke-width: 1.2;
+}
+
+.vv-svg .vd {
+    stroke: #9A9A92;
+    stroke-width: 1;
+    stroke-dasharray: 2 4;
+}
+
+.vv-svg .va-dot {
+    fill: var(--klein);
+}
+
+.vv-svg .vk-dot {
+    fill: #2A2A2A;
+}
+
+@media (max-width: 960px) {
+    .vv-row {
+        grid-template-columns: 56px minmax(0, 1fr);
+    }
+
+    .vv-art {
+        grid-column: 2;
+        grid-row: auto;
+        order: -1;
+        width: 150px;
+        padding: 0 0 18px;
+    }
+}
+
+@media (max-width: 600px) {
+    .vv-row {
+        grid-template-columns: 1fr;
+    }
+
+    .vv-art {
+        grid-column: 1;
+        width: 130px;
+    }
+}
