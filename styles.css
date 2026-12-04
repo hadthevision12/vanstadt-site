@@ -4622,3 +4622,94 @@ a.letter-row {
         height: 230px;
     }
 }
+
+/* ---------- Letter titles with a dictionary gloss ---------- */
+.letter-gloss,
+.band-gloss {
+    margin-top: 18px;
+    max-width: 34em;
+    font-size: 15px;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.78);
+}
+
+.gloss-word {
+    font-style: italic;
+    font-weight: 600;
+    color: var(--white);
+}
+
+.gloss-pos {
+    font-style: italic;
+    margin: 0 6px 0 4px;
+}
+
+.letter-row-gloss {
+    display: block;
+    margin-top: 6px;
+    font-family: var(--sans);
+    font-size: 14px;
+    font-style: italic;
+    letter-spacing: 0;
+    color: #77776F;
+}
+
+/* ---------- Errata ---------- */
+.letter-paper .letter-errata {
+    padding-top: 28px;
+    border-top: 1px solid #141414;
+}
+
+/* ---------- Accession numbers ---------- */
+.pf-acc {
+    display: block;
+    margin-top: 4px;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    color: #8A8A82;
+    font-variant-numeric: tabular-nums;
+}
+
+.drawer-acc {
+    margin-top: 4px;
+    font-size: 12px;
+    letter-spacing: 0.02em;
+    color: var(--gray);
+}
+
+/* ---------- Footer coordinates ---------- */
+.footer-coords {
+    color: var(--gray);
+    font-variant-numeric: tabular-nums;
+}
+
+/* ---------- List of plates ---------- */
+.plates-list {
+    margin-top: clamp(80px, 10vw, 128px);
+}
+
+.plates {
+    list-style: none;
+}
+
+.plates li {
+    display: grid;
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 16px;
+    padding: 12px 0;
+    border-bottom: 1px solid #DCDCD6;
+    font-size: 14px;
+    line-height: 1.55;
+    color: #4A4A45;
+}
+
+.plates b {
+    font-weight: 600;
+    color: var(--klein);
+    font-variant-numeric: tabular-nums;
+}
+
+.plates cite {
+    font-style: italic;
+}
