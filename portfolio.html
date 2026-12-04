@@ -30,6 +30,7 @@
             <a href="index.html" class="wordmark"><img src="images/logo-white.png" alt="Vanstadt Capital" width="843" height="159"></a>
             <nav class="nav-links" aria-label="Main">
                 <a href="portfolio.html" class="keep" aria-current="page">Portfolio</a>
+                <a href="reading.html">Reading</a>
                 <a href="letters.html" class="pill">Letters</a>
             </nav>
         </div>
@@ -62,6 +63,7 @@
                 </div>
                 <div class="perf-chart" role="img" aria-label="Line chart: today's holdings, equal-weighted, returned +148.8% since January 2025 against +28.6% for the S&amp;P 500.">
                     <svg class="perf-svg" preserveAspectRatio="none"></svg>
+                    <div class="perf-hand" aria-hidden="true"><img class="ph-arrow" src="images/hand/arrow-soft.png" alt=""><img class="ph-word" src="images/hand/the-gap-white.png" alt=""></div>
                     <div class="perf-tip" aria-hidden="true"></div>
                 </div>
             </div>
@@ -351,6 +353,7 @@
                 </div>
                 <div class="drawer-block drawer-sell">
                     <h3>What would make us sell</h3>
+                    <img class="hand drawer-hand" src="images/hand/sell-soft.png" alt="" aria-hidden="true">
                     <p class="drawer-sellp"></p>
                 </div>
                 <p class="drawer-note">Our view, which may change at any time. Not a recommendation to buy or sell.</p>
@@ -370,6 +373,7 @@
                     <ul>
                         <li><a href="portfolio.html">Portfolio</a></li>
                         <li><a href="letters.html">Letters</a></li>
+                        <li><a href="reading.html">Reading</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
@@ -542,6 +546,17 @@
                 svg.appendChild(el('circle', { class: 'perf-scrub-dot perf-scrub-fund', r: 5, cx: -10, cy: -10 }));
                 setReadout(f.length - 1);
                 outWhen.textContent = RANGES[range][2];
+
+                // Handwritten note pointing at the spread between the two lines today
+                const hand = chart.querySelector('.perf-hand');
+                if (hand) {
+                    const xe = x(f.length - 1);
+                    const mid = (y(f[f.length - 1]) + y(s[s.length - 1])) / 2;
+                    const w = Math.min(300, W * 0.42);
+                    hand.style.width = `${w}px`;
+                    hand.style.left = `${xe - w - 14}px`;
+                    hand.style.top = `${mid - w * 0.16}px`;
+                }
             };
 
             const setReadout = (i) => {
