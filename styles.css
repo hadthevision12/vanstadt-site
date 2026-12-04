@@ -5367,3 +5367,266 @@ a.letter-row .letter-status {
         border-bottom: 1px solid var(--rule);
     }
 }
+
+/* =====================================================================
+   Breaking the grid: a few deliberate moments
+   ===================================================================== */
+:root {
+    /* distance from the content edge to the viewport edge */
+    --bleed: calc((100vw - min(100vw, var(--max))) / 2 + var(--gutter));
+}
+
+/* 1. A lone sentence with a screen to itself, set off-centre */
+.lone {
+    min-height: 88vh;
+    min-height: 88svh;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--rule);
+}
+
+.lone .wrap {
+    width: 100%;
+}
+
+.lone-line {
+    margin-left: 33%;
+    max-width: 15ch;
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(34px, 4.6vw, 72px);
+    line-height: 1.08;
+    letter-spacing: -0.04em;
+    color: var(--ink);
+}
+
+/* 2. The fund statement's photograph runs off the right edge */
+.split-bleed {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: center;
+}
+
+.bleed-right {
+    margin-right: calc(var(--bleed) * -1);
+}
+
+.bleed-right .gp-frame {
+    aspect-ratio: 5 / 6;
+}
+
+.section-light .bleed-right .gp-frame {
+    aspect-ratio: 5 / 6;
+}
+
+.bleed-right figcaption {
+    padding-right: var(--bleed);
+}
+
+/* 3. Asymmetric gallery: one oversized plate off the left edge */
+.gallery-asym {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: clamp(20px, 3vw, 44px);
+    row-gap: clamp(60px, 9vw, 140px);
+    align-items: end;
+}
+
+.ga-big {
+    grid-column: 1 / span 7;
+    margin-left: calc(var(--bleed) * -1);
+}
+
+.ga-big .gp-frame {
+    aspect-ratio: 4 / 5;
+}
+
+.ga-side {
+    grid-column: 9 / span 4;
+    display: flex;
+    flex-direction: column;
+    gap: clamp(40px, 6vw, 96px);
+    align-self: stretch;
+    justify-content: space-between;
+}
+
+.ga-cap {
+    max-width: 24em;
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: var(--ink-mute);
+}
+
+.ga-cap b {
+    color: var(--ink);
+    font-weight: 600;
+    margin-right: 6px;
+}
+
+.ga-cap cite {
+    font-style: italic;
+}
+
+.ga-small .gp-frame {
+    aspect-ratio: 4 / 5;
+}
+
+.ga-low {
+    grid-column: 5 / span 4;
+}
+
+.ga-low .gp-frame {
+    aspect-ratio: 4 / 5;
+}
+
+/* 4. Hanging headlines: titles in a narrow left column, content offset */
+.pf-wrap,
+.reading-wrap {
+    max-width: var(--max);
+}
+
+.pf-exposure,
+.shelf,
+.plates-list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+    column-gap: clamp(32px, 5vw, 80px);
+    align-items: start;
+}
+
+.pf-exposure .pf-title,
+.shelf .shelf-title,
+.plates-list .shelf-title {
+    position: sticky;
+    top: calc(var(--nav-h) + 32px);
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.pf-exp-grid {
+    margin-top: 0;
+}
+
+.shelf-list,
+.plates {
+    border-top: 1px solid var(--ink);
+}
+
+.plates-list .reading-note {
+    grid-column: 2;
+}
+
+.pf-holdings {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+    column-gap: clamp(32px, 5vw, 80px);
+    align-items: start;
+}
+
+.pf-holdings-head {
+    grid-column: 1;
+    grid-row: 1 / span 6;
+    position: sticky;
+    top: calc(var(--nav-h) + 32px);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.pf-holdings-head p {
+    max-width: 16em;
+}
+
+.pf-group {
+    grid-column: 2;
+}
+
+.pf-group:first-of-type {
+    margin-top: 0;
+}
+
+.pf-holdings > svg {
+    position: absolute;
+}
+
+@media (max-width: 960px) {
+    .lone-line {
+        margin-left: 12%;
+    }
+
+    .split-bleed {
+        grid-template-columns: 1fr;
+    }
+
+    .bleed-right {
+        margin-left: calc(var(--gutter) * -1);
+        margin-right: calc(var(--gutter) * -1);
+    }
+
+    .bleed-right figcaption {
+        padding: 0 var(--gutter);
+    }
+
+    .gallery-asym {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .ga-big {
+        grid-column: 1 / -1;
+        margin-left: calc(var(--gutter) * -1);
+        margin-right: 18%;
+    }
+
+    .ga-side {
+        grid-column: 2;
+    }
+
+    .ga-low {
+        grid-column: 1;
+        grid-row: 2;
+        margin-top: 30%;
+    }
+
+    .pf-exposure,
+    .shelf,
+    .plates-list,
+    .pf-holdings {
+        grid-template-columns: 1fr;
+    }
+
+    .pf-exposure .pf-title,
+    .shelf .shelf-title,
+    .plates-list .shelf-title,
+    .pf-holdings-head {
+        position: static;
+        grid-row: auto;
+        margin-bottom: 24px;
+    }
+
+    .pf-group,
+    .plates-list .reading-note {
+        grid-column: 1;
+    }
+
+    .pf-group:first-of-type {
+        margin-top: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    .lone {
+        min-height: 70svh;
+    }
+
+    .lone-line {
+        margin-left: 0;
+        font-size: 34px;
+    }
+
+    .ga-big {
+        margin-right: 0;
+    }
+
+    .gallery-asym {
+        row-gap: 48px;
+    }
+}
