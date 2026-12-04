@@ -21,7 +21,7 @@
     <script>document.documentElement.classList.add('js');</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Architects+Daughter&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Architects+Daughter&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -42,31 +42,6 @@
             <div class="wrap">
                 <h1 class="page-title">Current positions</h1>
                 <p class="page-intro">Every holding, why we own it and what would make us sell. We publish positions so the record can be checked. We do not publish sizes.</p>
-            </div>
-        </section>
-
-        <section class="perf">
-            <div class="wrap">
-                <div class="perf-head">
-                    <div>
-                        <p class="perf-label">Current Holdings<a class="fn-ref" href="#fine-print" aria-label="See note on how this is calculated">*</a></p>
-                        <div class="perf-figures">
-                            <div class="perf-fig perf-fig-fund"><span class="perf-key"><i></i>Vanstadt holdings</span><b data-out="fund">+148.8%</b></div>
-                            <div class="perf-fig perf-fig-spx"><span class="perf-key"><i></i>S&amp;P 500</span><b data-out="spx">+28.6%</b></div>
-                        </div>
-                        <p class="perf-when" data-out="when">January 2025 to today</p>
-                    </div>
-                    <div class="filters perf-range" role="group" aria-label="Time range">
-                        <button class="filter" type="button" data-range="all" aria-pressed="true">Since 2025</button>
-                        <button class="filter" type="button" data-range="2025" aria-pressed="false">2025</button>
-                        <button class="filter" type="button" data-range="2026" aria-pressed="false">2026</button>
-                    </div>
-                </div>
-                <div class="perf-chart" role="img" aria-label="Line chart: today's holdings, equal-weighted, returned +148.8% since January 2025 against +28.6% for the S&amp;P 500.">
-                    <svg class="perf-svg" preserveAspectRatio="none"></svg>
-                    <div class="perf-hand" aria-hidden="true"><img class="ph-arrow" src="images/hand/arrow-soft.png" alt=""><img class="ph-word" src="images/hand/the-gap-white.png" alt=""></div>
-                    <div class="perf-tip" aria-hidden="true"></div>
-                </div>
             </div>
         </section>
 
@@ -153,6 +128,31 @@
     </g>
   </symbol>
 </svg>
+            </div>
+        </section>
+
+        <section class="perf paper">
+            <div class="wrap">
+                <div class="perf-head">
+                    <div>
+                        <p class="perf-label">Current Holdings<a class="fn-ref" href="#fine-print" aria-label="See note on how this is calculated">*</a></p>
+                        <div class="perf-figures">
+                            <div class="perf-fig perf-fig-fund"><span class="perf-key"><i></i>Vanstadt holdings</span><b data-out="fund">+148.8%</b></div>
+                            <div class="perf-fig perf-fig-spx"><span class="perf-key"><i></i>S&amp;P 500</span><b data-out="spx">+28.6%</b></div>
+                        </div>
+                        <p class="perf-when" data-out="when">January 2025 to today</p>
+                    </div>
+                    <div class="filters perf-range" role="group" aria-label="Time range">
+                        <button class="filter" type="button" data-range="all" aria-pressed="true">Since 2025</button>
+                        <button class="filter" type="button" data-range="2025" aria-pressed="false">2025</button>
+                        <button class="filter" type="button" data-range="2026" aria-pressed="false">2026</button>
+                    </div>
+                </div>
+                <div class="perf-chart" role="img" aria-label="Line chart: today's holdings, equal-weighted, returned +148.8% since January 2025 against +28.6% for the S&amp;P 500.">
+                    <svg class="perf-svg" preserveAspectRatio="none"></svg>
+                    <div class="perf-hand" aria-hidden="true"><img class="ph-arrow" src="images/hand/arrow-soft.png" alt=""><img class="ph-word" src="images/hand/the-gap-white.png" alt=""></div>
+                    <div class="perf-tip" aria-hidden="true"></div>
+                </div>
             </div>
         </section>
 

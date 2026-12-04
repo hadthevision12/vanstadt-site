@@ -4713,3 +4713,657 @@ a.letter-row {
 .plates cite {
     font-style: italic;
 }
+
+/* =====================================================================
+   Paper and ink. One material language: paper sections, ink type,
+   Klein as the single accent. Black is kept for the hero and footer only.
+   ===================================================================== */
+:root {
+    --paper: #F7F7F4;
+    --ink: #141414;
+    --ink-soft: #4A4A45;
+    --ink-mute: #77776F;
+    --rule: #DCDCD6;
+    --serif-text: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+}
+
+.paper,
+.section-light,
+.section-paper {
+    background: var(--paper);
+    color: var(--ink);
+}
+
+/* No glows anywhere */
+.perf-line-fund,
+.perf-dot-fund,
+.feat-dot,
+.feat-dot-hi,
+.flow,
+.scan-line,
+.edge-base,
+.edge-run {
+    filter: none !important;
+}
+
+.perf-fig-fund .perf-key i,
+.ex-key-fund::before {
+    box-shadow: none;
+}
+
+.band-plate img {
+    box-shadow: none;
+}
+
+/* ---------- Engine on paper ---------- */
+.engine.paper .statement,
+.engine.paper .engine-step h3 {
+    color: var(--ink);
+}
+
+.engine.paper .lede,
+.engine.paper .engine-step p {
+    color: var(--ink-soft);
+}
+
+.engine.paper .engine-num {
+    color: var(--ink-mute);
+}
+
+.engine.paper .engine-step.is-active .engine-num {
+    color: var(--klein);
+}
+
+.engine.paper .plate-top,
+.engine.paper .plate-side,
+.engine.paper .prism-side,
+.engine.paper .prism-top {
+    fill: var(--paper);
+    stroke: #1A1A1A;
+}
+
+.engine.paper .plate-side {
+    stroke: #8A8A82;
+}
+
+.engine.paper .grid {
+    stroke: #C6CBD8;
+}
+
+.engine.paper .ext {
+    stroke: #E4E6EC;
+}
+
+.engine.paper .hole {
+    stroke: #8A8A82;
+}
+
+.engine.paper .line {
+    stroke: #2A2A2A;
+}
+
+.engine.paper .line.faint {
+    stroke: #A0A5B2;
+}
+
+.engine.paper .accent {
+    stroke: #2A2A2A;
+}
+
+.engine.paper .via,
+.engine.paper .sensor {
+    fill: #2A2A2A;
+}
+
+.engine.paper .die,
+.engine.paper .chip-top {
+    fill: rgba(0, 47, 167, 0.08);
+}
+
+.engine.paper .bp-layer.is-active .plate-top {
+    fill: rgba(0, 47, 167, 0.07);
+    stroke: var(--klein);
+}
+
+.engine.paper .bp-layer.is-active .accent,
+.engine.paper .bp-layer.is-active .flow {
+    stroke: var(--klein);
+}
+
+.engine.paper .bp-layer.is-active .via,
+.engine.paper .bp-layer.is-active .sensor {
+    fill: var(--klein);
+}
+
+.engine.paper .bp-layer.is-active .node-top,
+.engine.paper .bp-layer.is-active .rack-top {
+    fill: rgba(0, 47, 167, 0.14);
+}
+
+.engine.paper .anno-line,
+.engine.paper .anno-dot {
+    stroke: #9A9FAC;
+    fill: none;
+}
+
+.engine.paper .anno-dot {
+    fill: #9A9FAC;
+}
+
+.engine.paper .anno-name {
+    fill: #2A2A2A;
+}
+
+.engine.paper .anno-code,
+.engine.paper .anno-vert,
+.engine.paper .anno-fig {
+    fill: #8A8F9C;
+}
+
+.engine.paper .anno.is-active .anno-name {
+    fill: var(--ink);
+}
+
+.engine.paper .anno.is-active .anno-code {
+    fill: var(--klein);
+}
+
+.engine.paper .anno.is-active .anno-line {
+    stroke: var(--klein);
+}
+
+/* ---------- Approach cards on paper ---------- */
+.paper .statement,
+.paper .section-head .statement {
+    color: var(--ink);
+}
+
+.paper .text-link {
+    color: var(--ink);
+}
+
+.paper .feature {
+    background: #FFFFFF;
+    border-color: var(--rule);
+}
+
+.paper .feature-art {
+    background: #EFF1F6;
+    border-color: #E3E6EE;
+}
+
+.paper .feat-stroke path {
+    stroke: #1A1A1A;
+}
+
+.paper .feat-dot {
+    fill: #1A1A1A;
+}
+
+.paper .feat-dot-hi {
+    fill: var(--paper);
+    stroke: var(--klein);
+}
+
+.paper .feat-bar {
+    fill: rgba(0, 47, 167, 0.04);
+    stroke: #6A6A64;
+}
+
+.paper .feat-bar-hi {
+    fill: rgba(0, 47, 167, 0.14);
+    stroke: var(--klein);
+}
+
+.paper .feature-title {
+    color: var(--ink);
+}
+
+.paper .feature-text {
+    color: var(--ink-soft);
+}
+
+/* ---------- Gallery and facts on paper ---------- */
+.gallery.paper .gallery-photo figcaption {
+    color: var(--ink-mute);
+}
+
+.gallery.paper .gallery-photo figcaption b,
+.section-light .gallery-photo figcaption b {
+    color: var(--ink);
+}
+
+.section-light .facts > div,
+.section-light .facts {
+    border-color: var(--rule);
+}
+
+/* ---------- Performance on paper, quieter ---------- */
+.perf.paper {
+    padding: clamp(80px, 9vw, 120px) 0 clamp(40px, 5vw, 64px);
+}
+
+.perf.paper .perf-label {
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: clamp(26px, 2.6vw, 34px);
+    font-weight: 500;
+    letter-spacing: -0.03em;
+}
+
+.perf.paper .perf-fig b {
+    font-size: clamp(24px, 2.4vw, 32px);
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin-top: 4px;
+}
+
+.perf.paper .perf-fig-spx b {
+    color: var(--ink-mute);
+}
+
+.perf.paper .perf-key,
+.perf.paper .perf-when {
+    color: var(--ink-mute);
+}
+
+.perf.paper .perf-fig-fund .perf-key i {
+    background: var(--klein);
+}
+
+.perf.paper .perf-fig-spx .perf-key i {
+    background: #A0A09A;
+}
+
+.perf.paper .perf-chart {
+    height: clamp(220px, 26vw, 320px);
+}
+
+.perf.paper .perf-line-fund {
+    stroke: var(--klein);
+    stroke-width: 1.75;
+}
+
+.perf.paper .perf-line-spx {
+    stroke: #A0A09A;
+    stroke-width: 1.25;
+}
+
+.perf.paper .perf-area {
+    opacity: 0.35;
+}
+
+.perf.paper .perf-zero {
+    stroke: #CFCFC8;
+}
+
+.perf.paper .perf-axis {
+    fill: #8A8A82;
+}
+
+.perf.paper .perf-dot-fund {
+    fill: var(--klein);
+}
+
+.perf.paper .perf-dot-spx {
+    fill: #A0A09A;
+}
+
+.perf.paper .perf-scrub {
+    stroke: rgba(20, 20, 20, 0.3);
+}
+
+.perf.paper .perf-scrub-fund {
+    fill: var(--klein);
+}
+
+.perf.paper .perf-scrub-spx {
+    fill: #A0A09A;
+}
+
+.perf.paper .perf-tip {
+    color: var(--ink);
+}
+
+.perf.paper .fn-ref {
+    color: var(--klein);
+}
+
+/* the handwritten note in ink on paper */
+.perf.paper .perf-hand {
+    filter: brightness(0) saturate(100%);
+    opacity: 0.75;
+}
+
+.perf + .fine-print {
+    background: var(--paper);
+    padding-top: 0;
+}
+
+.perf + .fine-print p {
+    color: #8A8A82;
+}
+
+.pf-paper {
+    padding-bottom: 0;
+}
+
+/* ---------- Thesis drawer on paper ---------- */
+.drawer {
+    background: var(--paper);
+    border-left: 1px solid var(--rule);
+    color: var(--ink);
+}
+
+.drawer-scrim {
+    background: rgba(20, 20, 20, 0.28);
+}
+
+.drawer-plate img {
+    background: #EDEDE8;
+    border-color: var(--rule);
+}
+
+.drawer-plate figcaption {
+    color: var(--ink-mute);
+}
+
+.drawer-plate figcaption b,
+.drawer .drawer-name {
+    color: var(--ink);
+}
+
+.drawer .drawer-ticker {
+    color: var(--klein);
+}
+
+.drawer-acc,
+.drawer-theme,
+.drawer-note {
+    color: var(--ink-mute);
+}
+
+.drawer-block {
+    border-top-color: var(--rule);
+}
+
+.drawer-block h3 {
+    color: var(--klein);
+}
+
+.drawer-block p,
+.drawer-watch li {
+    color: #33332F;
+}
+
+.drawer-watch li::before {
+    background: var(--klein);
+}
+
+.drawer-close {
+    border-color: #CFCFC8;
+    background: var(--paper);
+}
+
+.drawer-close svg {
+    stroke: var(--ink);
+}
+
+.drawer-close:hover {
+    background: var(--ink);
+}
+
+.drawer-close:hover svg {
+    stroke: var(--paper);
+}
+
+.drawer-hand {
+    filter: brightness(0) saturate(100%);
+    opacity: 0.8;
+}
+
+/* ---------- Letter plate on paper ---------- */
+.letter-plate.paper {
+    border-bottom: 0;
+}
+
+.letter-plate.paper .plate figcaption {
+    color: var(--ink-mute);
+}
+
+.letter-plate.paper .plate figcaption b {
+    color: var(--ink);
+}
+
+.letter-plate.paper .letter-epigraphs blockquote {
+    color: var(--ink);
+}
+
+.letter-plate.paper .letter-epigraphs figcaption {
+    color: var(--ink-mute);
+}
+
+.letter-plate.paper + .letter-paper .letter-layout {
+    padding-top: clamp(40px, 5vw, 64px);
+}
+
+/* =====================================================================
+   Text links instead of pill buttons
+   ===================================================================== */
+.pill,
+.pill-light,
+.pill-ghost,
+.pill-dark {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    height: auto;
+    padding: 0 0 4px;
+    border: 0;
+    border-bottom: 1px solid currentColor;
+    border-radius: 0;
+    background: none;
+    color: inherit;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0;
+    transition: opacity 0.2s ease;
+}
+
+.pill:hover,
+.pill-light:hover,
+.pill-ghost:hover,
+.pill-dark:hover {
+    background: none;
+    border-color: currentColor;
+    color: inherit;
+    opacity: 0.6;
+}
+
+.hero .pill,
+.band-photo .pill,
+.letter-cover .pill {
+    color: var(--white);
+}
+
+.paper .pill,
+.section-light .pill {
+    color: var(--ink);
+}
+
+.hero-actions,
+.band-actions,
+.letter-actions {
+    gap: 32px;
+}
+
+/* nav: Letters is a plain link like the others */
+.nav-links a.pill {
+    height: auto;
+    padding: 0;
+    border: 0;
+    font-size: 15px;
+    color: var(--gray);
+}
+
+.nav-links a.pill:hover,
+.nav-links a.pill[aria-current="page"] {
+    color: var(--white);
+    opacity: 1;
+}
+
+/* range selector as quiet text tabs */
+.filter {
+    height: auto;
+    padding: 0 0 4px;
+    border: 0;
+    border-bottom: 1px solid transparent;
+    border-radius: 0;
+    background: none;
+    color: var(--ink-mute);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.filter:hover {
+    color: var(--ink);
+    background: none;
+}
+
+.filter[aria-pressed="true"] {
+    background: none;
+    color: var(--ink);
+    border-bottom-color: var(--ink);
+}
+
+.filters {
+    gap: 24px;
+}
+
+/* PDF links */
+.toc-pdf {
+    padding: 0 0 4px;
+    border: 0;
+    border-bottom: 1px solid currentColor;
+    border-radius: 0;
+}
+
+.letter-paper .toc-pdf {
+    color: var(--ink);
+}
+
+.toc-pdf:hover,
+.letter-paper .toc-pdf:hover {
+    background: none;
+    color: var(--klein);
+}
+
+.letter-pdf {
+    padding: 0 0 3px;
+    border: 0;
+    border-bottom: 1px solid currentColor;
+    border-radius: 0;
+}
+
+a.letter-row .letter-status {
+    background: none;
+    color: var(--klein);
+    padding: 0;
+    border-radius: 0;
+    font-weight: 600;
+}
+
+/* =====================================================================
+   A serif for long-form reading: letter and reading bodies only
+   ===================================================================== */
+.letter-body > section > p,
+.letter-body .letter-salutation,
+.letter-paper .letter-body p:not(.ex-note):not(.lv-head),
+.letter-convictions li,
+.book p {
+    font-family: var(--serif-text);
+    font-optical-sizing: auto;
+}
+
+.letter-body > section > p,
+.letter-paper .letter-body p:not(.ex-note):not(.lv-head):not(.letter-lead) {
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+.letter-variants p span,
+.letter-contents p,
+.letter-risks p,
+.letter-body .letter-disclaimer {
+    font-family: var(--sans);
+}
+
+.letter-body .letter-disclaimer {
+    font-size: 12px;
+}
+
+.letter-variants p {
+    font-family: var(--serif-text);
+}
+
+.book p {
+    font-size: 17px;
+    line-height: 1.65;
+}
+
+@media (max-width: 960px) {
+    .engine.paper .engine-visual {
+        background: linear-gradient(180deg, var(--paper) 85%, rgba(247, 247, 244, 0));
+    }
+}
+
+@media (max-width: 600px) {
+    .letter-body > section > p,
+    .letter-paper .letter-body p:not(.ex-note):not(.lv-head):not(.letter-lead) {
+        font-size: 17.5px;
+    }
+}
+
+/* Approach principles set directly on paper, divided by rules */
+.paper .features {
+    gap: 0;
+    border-top: 1px solid var(--ink);
+}
+
+.paper .feature {
+    background: none;
+    border: 0;
+    border-radius: 0;
+    padding: 28px 32px 8px 0;
+}
+
+.paper .feature + .feature {
+    padding-left: 32px;
+    border-left: 1px solid var(--rule);
+}
+
+.paper .feature-art {
+    background: none;
+    border: 0;
+    height: 150px;
+    margin-bottom: 20px;
+    place-items: center start;
+}
+
+.paper .feat-svg {
+    width: 62%;
+}
+
+.paper .feature-title,
+.paper .feature-text {
+    padding: 0;
+}
+
+@media (max-width: 1100px) {
+    .paper .feature,
+    .paper .feature + .feature {
+        padding: 28px 0 24px;
+        border-left: 0;
+        border-bottom: 1px solid var(--rule);
+    }
+}
