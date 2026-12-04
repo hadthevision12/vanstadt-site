@@ -108,7 +108,7 @@
                             <ol>
                                 <li><b>AI keeps compounding.</b> Capability will improve faster than the market is pricing, and each model generation will need more of everything beneath it.</li>
                                 <li><b>The profits land upstream first.</b> In the near term, the winners are whoever controls what the build-out runs short of: memory, compute, power and security.</li>
-                                <li class="circled"><img class="hand hand-circle" src="images/hand/circle-klein.png" alt="" aria-hidden="true"><b>Survival comes before returns.</b> We hold that view concentrated, fully paid for and with a written reason to sell every position, because being right too early is the most common way to be wrong.</li>
+                                <li><b>Survival comes before returns.</b> We hold that view concentrated, fully paid for and with a written reason to sell every position, because being right too early is the most common way to be wrong.</li>
                             </ol>
                         </div>
                         <p>Each section stands on its own, so read it in any order.</p>
@@ -142,10 +142,9 @@
 
                     <section id="gap">
                         <h2><span class="sec-num">I.</span> The gap</h2>
-                        <img class="hand hand-gap" src="images/hand/the-gap-klein.png" alt="" aria-hidden="true">
                         <p>Spend a week with people who build AI models and you come away believing the next two years will bring more progress than the last five. Spend a week with people who price AI stocks and you come away with something closer to fatigue: spending has peaked, agents are saturating, the trade is crowded. Both groups are smart. They cannot both be right.</p>
                         <p>We side with the builders on direction and with the skeptics on price. We think capability keeps compounding, and that each model generation needs more chips, more memory, more power and more protection than the one before it. That spending lands on a short list of companies that control the constraints, and their customers do not get to say no.</p>
-                        <blockquote class="letter-quote">We do not try to pick which AI applications win. We own what every one of them has to buy.<img class="hand hand-underline" src="images/hand/underline-klein.png" alt="" aria-hidden="true"></blockquote>
+                        <blockquote class="letter-quote">We do not try to pick which AI applications win. We own what every one of them has to buy.</blockquote>
                         <p>Markets tend to price a technology cycle one stage at a time: the chips first, then memory, then power, then the capacity to run it all.<span class="sidenote" role="note">2026 was a clean example. AI stocks fell hard in July while the people building the models kept raising their expectations. We read that as a gap, not a verdict.</span> Our job is to work out which constraint is still cheap, and to leave the ones that no longer are. Being early is fine. Being early and forced to sell is not.</p>
                     </section>
 
@@ -164,7 +163,6 @@
                         <p>Each holding has a written thesis, the metrics we watch and the conditions under which we would sell, all on the <a href="portfolio.html">portfolio page</a>. In one line each:</p>
                         <figure class="letter-exhibit">
                             <figcaption><b>Exhibit 2</b> Holdings at inception</figcaption>
-                            <span class="hand-here" aria-hidden="true"><img src="images/hand/here-klein.png" alt=""><img src="images/hand/arrow-klein.png" alt="" class="hand-arrow"></span>
                             <div class="ex-table-wrap">
                                 <table class="ex-table">
                                     <thead><tr><th scope="col">Ticker</th><th scope="col">Company</th><th scope="col">Layer</th><th scope="col">Why we own it</th></tr></thead>
@@ -187,7 +185,6 @@
 
                     <section id="differ">
                         <h2><span class="sec-num">IV.</span> Where we differ from consensus</h2>
-                        <img class="hand hand-note" src="images/hand/note-klein.png" alt="" aria-hidden="true">
                         <p>A position is only worth holding if we see something the price does not. These are the five places where our view and the market&rsquo;s part ways today.</p>
                         <ol class="letter-variants">
                             <li>
@@ -221,7 +218,6 @@
 
                     <section id="lose">
                         <h2><span class="sec-num">V.</span> How we lose money</h2>
-                        <img class="hand hand-sell" src="images/hand/sell-klein.png" alt="" aria-hidden="true">
                         <p>It is December 2027 and the fund is down by half. Working backwards, these are the most likely reasons.</p>
                         <div class="letter-risks">
                             <div>
@@ -324,7 +320,7 @@
         }
 
         // Photographs drift slowly against the scroll
-        const drifters = document.querySelectorAll('.drift');
+        const drifters = [];
         if (drifters.length && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
             let ticking = false;
             const update = () => {

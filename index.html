@@ -115,8 +115,8 @@
                         <span>Principal, Vanstadt Capital</span>
                     </div>
                 </div>
-                <figure class="gallery-photo reveal">
-                    <div class="gp-frame drift"><img src="images/plates/abbott-federal-reserve.jpg" alt="Berenice Abbott photograph of the Federal Reserve Bank building in lower Manhattan, its stone wall running down a narrow street" width="1286" height="1600" loading="lazy"></div>
+                <figure class="gallery-photo">
+                    <div class="gp-frame"><img src="images/plates/abbott-federal-reserve.jpg" alt="Berenice Abbott photograph of the Federal Reserve Bank building in lower Manhattan, its stone wall running down a narrow street" width="1286" height="1600" loading="lazy"></div>
                     <figcaption>Berenice Abbott, <cite>Federal Reserve Bldg.</cite>, from <cite>Changing New York</cite>, 1935&ndash;39. The New York Public Library.</figcaption>
                 </figure>
             </div>
@@ -173,15 +173,15 @@
             <div class="wrap">
                 <div class="gallery-grid">
                     <figure class="gallery-photo reveal" style="--stagger:0s">
-                        <div class="gp-frame drift"><img src="images/plates/abbott-hanover-square.jpg" alt="Elevated railway tracks casting shadows over Hanover Square" width="1275" height="1600" loading="lazy"></div>
+                        <div class="gp-frame"><img src="images/plates/abbott-hanover-square.jpg" alt="Elevated railway tracks casting shadows over Hanover Square" width="1275" height="1600" loading="lazy"></div>
                         <figcaption>Berenice Abbott, <cite>El, Second and Third Avenue Lines, Hanover Square</cite>, from <cite>Changing New York</cite>, 1935&ndash;39. The New York Public Library.</figcaption>
                     </figure>
                     <figure class="gallery-photo gallery-photo-lift reveal" style="--stagger:.08s">
-                        <div class="gp-frame drift"><img src="images/plates/abbott-manhattan-bridge.jpg" alt="The steel walkway of the Manhattan Bridge stretching into haze" width="1282" height="1600" loading="lazy"></div>
+                        <div class="gp-frame"><img src="images/plates/abbott-manhattan-bridge.jpg" alt="The steel walkway of the Manhattan Bridge stretching into haze" width="1282" height="1600" loading="lazy"></div>
                         <figcaption>Berenice Abbott, <cite>Manhattan Bridge</cite>, from <cite>Changing New York</cite>, 1935&ndash;39. The New York Public Library.</figcaption>
                     </figure>
                     <figure class="gallery-photo reveal" style="--stagger:.16s">
-                        <div class="gp-frame drift"><img src="images/plates/abbott-construction.jpg" alt="Old brick walls beside new towers in lower Manhattan" width="1268" height="1600" loading="lazy"></div>
+                        <div class="gp-frame"><img src="images/plates/abbott-construction.jpg" alt="Old brick walls beside new towers in lower Manhattan" width="1268" height="1600" loading="lazy"></div>
                         <figcaption>Berenice Abbott, <cite>Construction Old and New</cite>, from <cite>Changing New York</cite>, 1935&ndash;39. The New York Public Library.</figcaption>
                     </figure>
                 </div>
@@ -300,7 +300,7 @@
         }
 
         // Photographs drift slowly against the scroll
-        const drifters = document.querySelectorAll('.drift');
+        const drifters = [];
         if (drifters.length && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
             let ticking = false;
             const update = () => {

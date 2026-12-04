@@ -353,7 +353,6 @@
                 </div>
                 <div class="drawer-block drawer-sell">
                     <h3>What would make us sell</h3>
-                    <img class="hand drawer-hand" src="images/hand/sell-soft.png" alt="" aria-hidden="true">
                     <p class="drawer-sellp"></p>
                 </div>
                 <p class="drawer-note">Our view, which may change at any time. Not a recommendation to buy or sell.</p>
@@ -529,7 +528,7 @@
                 svg.appendChild(line(s, 'perf-line perf-line-spx'));
                 const fl = line(f, 'perf-line perf-line-fund');
                 svg.appendChild(fl);
-                if (!reduce) {
+                if (false) {
                     const len = fl.getTotalLength();
                     fl.style.strokeDasharray = len;
                     fl.style.strokeDashoffset = len;
@@ -620,7 +619,7 @@
         }
 
         // Photographs drift slowly against the scroll
-        const drifters = document.querySelectorAll('.drift');
+        const drifters = [];
         if (drifters.length && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
             let ticking = false;
             const update = () => {

@@ -38,7 +38,7 @@
 
     <main>
         <section class="page-head has-photo">
-            <div class="duo page-photo drift"><img src="images/plates/abbott-penthouse.jpg" alt="Berenice Abbott photograph looking over Manhattan rooftops from a penthouse terrace"></div>
+            <div class="duo page-photo"><img src="images/plates/abbott-penthouse.jpg" alt="Berenice Abbott photograph looking over Manhattan rooftops from a penthouse terrace"></div>
             <div class="wrap">
                 <h1 class="page-title">Quarterly letters.</h1>
                 <p class="page-intro">Every quarter: results against the S&amp;P 500, every change to the book and why, one thesis in depth, and at least one mistake.</p>
@@ -115,7 +115,7 @@
         }
 
         // Photographs drift slowly against the scroll
-        const drifters = document.querySelectorAll('.drift');
+        const drifters = [];
         if (drifters.length && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
             let ticking = false;
             const update = () => {

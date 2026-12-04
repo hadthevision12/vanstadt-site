@@ -4138,3 +4138,84 @@ a.letter-row {
         display: none;
     }
 }
+
+/* ---------- Calm: nothing moves unless the reader touches it ---------- */
+.js .reveal,
+.js .reveal.in {
+    opacity: 1;
+    transform: none;
+    filter: none;
+    transition: none;
+}
+
+.hero-title,
+.hero-sub,
+.hero-actions {
+    animation: none;
+}
+
+.drift img {
+    transform: none;
+}
+
+.bp-layer.is-active .flow,
+.bp-layer.is-active .scan,
+.bp-layer.is-active .sensor,
+.bp-layer.is-active .node-top,
+.bp-layer.is-active .rack-top {
+    animation: none;
+}
+
+.bp-layer.is-active .flow {
+    opacity: 0.85;
+    stroke-dasharray: none;
+    filter: none;
+}
+
+.bp-layer.is-active .scan {
+    opacity: 0;
+}
+
+.bp-layer.is-active .node-top,
+.bp-layer.is-active .rack-top {
+    fill: rgba(45, 91, 255, 0.35);
+}
+
+.js .feature .draw,
+.js .feature.in .draw {
+    stroke-dashoffset: 0;
+    stroke-dasharray: none;
+    transition: none;
+}
+
+.js .feature .draw[stroke-dasharray] {
+    stroke-dasharray: 4 6;
+    opacity: 1;
+}
+
+.js .feature .grow,
+.js .feature .pop {
+    transform: none;
+    transition: none;
+}
+
+.feat-dot.rise {
+    animation: none;
+}
+
+.js .exposure .exp-bar span {
+    transform: none;
+    transition: none;
+}
+
+.card:hover .card-motif,
+.feature:hover .feature-art img {
+    transform: none;
+}
+
+.bp-layer,
+.anno,
+.engine-step,
+.engine-num {
+    transition-duration: 0.3s;
+}
